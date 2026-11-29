@@ -94,17 +94,19 @@ function safeJsonParse(raw) {
 // Las ideas ya vienen puntuadas desde research.js (score.js).
 // Solo ordenamos por score y aplicamos las reglas de ratio.
 
-// Experimento de priorización por fuente (iniciado 2026-10-10 a pedido de Mirko):
-// durante un par de semanas se prioriza contenido de TikTok viral para ver cómo
-// rinde frente al resto. Cada post guarda `fuente` en el histórico (ver
-// history.js) y `node insights.js` lo compara contra las demás fuentes.
-// Vence solo en `hasta`: después vuelve al orden por score. Para extenderlo o
-// cortarlo antes basta editar esta constante.
+// Experimento de priorización por fuente: se prioriza contenido de TikTok viral
+// para ver cómo rinde frente al resto. Cada post guarda `origen_idea` en el
+// histórico (ver history.js) y `node insights.js` lo compara contra los demás
+// orígenes. Vence solo en `hasta`: después vuelve al orden por score.
+// Historial: 1ª ronda 2026-10-10 → 10-24, cortada de hecho el 10-14 porque el
+// token de Meta expiró y el bot no publicó hasta el 2026-11-29 (solo salieron 2
+// posts de TikTok, sin datos para comparar). 2ª ronda reprogramada el
+// 2026-11-29 a pedido de Mirko: 2026-11-30 → 12-14.
 const EXPERIMENTO_PRIORIDAD = {
   fuente:   'tiktok_viral',
   minScore: 8,            // piso de calidad: no se prioriza basura por ser viral
-  desde:    '2026-10-10',
-  hasta:    '2026-10-24',
+  desde:    '2026-11-30',
+  hasta:    '2026-12-14',
 };
 
 function experimentoActivo(hoy = new Date().toISOString().slice(0, 10)) {
