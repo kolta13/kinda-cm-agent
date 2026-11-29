@@ -883,6 +883,13 @@ function fixFactorCountInPortada(carousel) {
   if (match && Number(match[0]) !== factorCount) {
     portada.titulo = portada.titulo.replace(/\d+/, String(factorCount));
   }
+  // El caption también promete la cantidad ("6 factores clave...") y Gemini lo
+  // escribe aparte de la portada: pasó con Akriila (2026-11-29), caption "6" y
+  // portada "5". Mismo arreglo en código, siempre exacto.
+  const cap = carousel.caption_instagram;
+  if (typeof cap === 'string') {
+    carousel.caption_instagram = cap.replace(/^(\D*)(\d+)(\s+(?:factores|claves))/i, (m, pre, n, rest) => pre + factorCount + rest);
+  }
 }
 
 // Quita el punto final de los títulos de slide. En display de 82-108px un punto
@@ -988,13 +995,16 @@ function neutralizeSpanish(obj) {
 
 // ── Función principal ─────────────────────────────────────────────────────
 
-async function generate({ excludeIds = [] } = {}) {
+async function generate({ excludeIds = [], forceId = null } = {}) {
   // Obtener topics publicados recientemente (últimos 5 días → no repetir)
   const recentTopics = backlog.getRecentTopics(5);
   console.log('[generate] Topics recientes (excluidos):', [...recentTopics].join(', ') || 'ninguno');
 
   // Obtener ideas pendientes del backlog
-  let pending = backlog.getPendingIdeas(recentTopics);
+  // forceId: generar el carrusel de UNA idea específica (casos de artista que se
+  // arman a mano, `node generate.js --id <id>`). No aplica la exclusión de temas
+  // recientes ni el experimento: la idea se eligió a propósito.
+  let pending = backlog.getPendingIdeas(forceId ? new Set() : recentTopics);
 
   // Ideas ya rechazadas por el supervisor en este mismo ciclo (ver agent.js):
   // se excluyen para que el segundo intento del día pruebe una idea distinta.
@@ -1023,7 +1033,15 @@ async function generate({ excludeIds = [] } = {}) {
   console.log(`[generate] ${pending.length} ideas pendientes (${scoredCount} con score, ${pending.length - scoredCount} sin score)`);
 
   // Seleccionar ganador por score (ya calculado en research.js via score.js)
-  const { winner, sorted } = selectWinner(pending);
+  let winner, sorted;
+  if (forceId) {
+    winner = pending.find(p => backlog.ideaId(p.title) === forceId);
+    if (!winner) throw new Error(`forceId "${forceId}" no está entre las ideas pendientes`);
+    sorted = [...pending].sort((a, b) => (b.score_total || 0) - (a.score_total || 0));
+    console.log(`[generate] Idea forzada por id: ${forceId}`);
+  } else {
+    ({ winner, sorted } = selectWinner(pending));
+  }
 
   console.log('\n[generate] Top 5 ideas:');
   sorted.slice(0, 5).forEach((s, i) => {
@@ -1090,7 +1108,7 @@ async function generate({ excludeIds = [] } = {}) {
     // sistema controla y rota, así que son las que se pueden correlacionar
     // contra el rendimiento del post. Sin esto el análisis no puede responder
     // "¿qué formato funciona mejor?", que es justamente la pregunta útil.
-    formato:      getDailyFormat().nombre,
+    formato:      winner.artist_name ? CASO_DE_ARTISTA_FORMATO.nombre : getDailyFormat().nombre,
     cta_mode:     getDailyCtaMode(),
     top_10:       sorted.slice(0, 10), // preview de las candidatas mejor puntuadas, no el backlog completo
     carousel,
@@ -1110,7 +1128,9 @@ async function generate({ excludeIds = [] } = {}) {
 }
 
 if (require.main === module) {
-  generate().catch(e => { console.error('[generate] Error fatal:', e); process.exit(1); });
+  const idArg = process.argv.indexOf('--id');
+  const forceId = idArg > -1 ? process.argv[idArg + 1] : null;
+  generate({ forceId }).catch(e => { console.error('[generate] Error fatal:', e); process.exit(1); });
 }
 
 module.exports = { generate, generateCarousel, selectWinner, getDailyFormat, getDailyCtaMode };
