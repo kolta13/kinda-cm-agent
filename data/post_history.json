@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-10-13T23:10:03.270Z",
+  "updated_at": "2026-11-29T20:00:05.859Z",
   "posts": [
     {
       "platform": "instagram",
@@ -3820,6 +3820,158 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-10-13/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-10-13/slide-06.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-10-13/slide-07.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-11-29T19:59:59.401Z",
+      "week": "2026-11-29",
+      "tema": "Cómo promocionar tu música y crear una base de fans real",
+      "topic_tag": "distribucion",
+      "audience_type": "artista",
+      "formato": "ERROR Y CONSECUENCIA",
+      "cta_mode": "blando",
+      "origen_idea": "google",
+      "backlog_id": "2oiq5y",
+      "winner_score": 9.5,
+      "post_id": "17983551474068214",
+      "caption": "Lanzar tu música es solo el primer paso. El verdadero desafío es construir una base de fans sólida y duradera. 👇\n\n#MusicaLatina #PromocionMusical #ConstruccionDeFans #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#PromocionMusical",
+        "#ConstruccionDeFans",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "5 errores que frenan tu crecimiento y cómo evitarlos",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 1",
+          "titulo": "Ignorar el prelanzamiento",
+          "body": "Lanzar sin anticipación es un error caro. Dejas pasar la oportunidad de generar expectativa y asegurarte que las plataformas consideren tu tema para playlists editoriales."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 2",
+          "titulo": "No pitchar a playlists editoriales",
+          "body": "No enviar tu canción a las playlists de Spotify for Artists al menos 7 días antes del lanzamiento limita su exposición. Es una ventana clave para el descubrimiento algorítmico."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 3",
+          "titulo": "Usar redes sociales de forma genérica",
+          "body": "Publicar sin estrategia en redes sociales no crea comunidad. El error es no conectar el contenido de tus plataformas con el descubrimiento de tu música en otras."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 4",
+          "titulo": "Descuidar el engagement real",
+          "body": "Centrarse solo en métricas superficiales en lugar de construir una conexión genuina con oyentes limita el crecimiento. Una comunidad fiel es el activo más valioso."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 5",
+          "titulo": "No entender el ciclo del fan",
+          "body": "Promocionar un lanzamiento como evento único sin planificar cómo mantener el interés post-lanzamiento hace que los oyentes se pierdan. Piensa en la retención."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Crea una estrategia sólida para conectar con tu audiencia",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-11-29/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-11-29/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-11-29/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-11-29/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-11-29/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-11-29/slide-06.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-11-29/slide-07.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-11-29T20:00:05.859Z",
+      "week": "2026-11-29",
+      "tema": "Cómo promocionar tu música y crear una base de fans real",
+      "topic_tag": "distribucion",
+      "audience_type": "artista",
+      "formato": "ERROR Y CONSECUENCIA",
+      "cta_mode": "blando",
+      "origen_idea": "google",
+      "backlog_id": "2oiq5y",
+      "winner_score": 9.5,
+      "post_id": "p_inbox_url~v2.7713685166048315400",
+      "caption": "Lanzar tu música es solo el primer paso. El verdadero desafío es construir una base de fans sólida y duradera. 👇\n\n#MusicaLatina #PromocionMusical #ConstruccionDeFans #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#PromocionMusical",
+        "#ConstruccionDeFans",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "5 errores que frenan tu crecimiento y cómo evitarlos",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 1",
+          "titulo": "Ignorar el prelanzamiento",
+          "body": "Lanzar sin anticipación es un error caro. Dejas pasar la oportunidad de generar expectativa y asegurarte que las plataformas consideren tu tema para playlists editoriales."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 2",
+          "titulo": "No pitchar a playlists editoriales",
+          "body": "No enviar tu canción a las playlists de Spotify for Artists al menos 7 días antes del lanzamiento limita su exposición. Es una ventana clave para el descubrimiento algorítmico."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 3",
+          "titulo": "Usar redes sociales de forma genérica",
+          "body": "Publicar sin estrategia en redes sociales no crea comunidad. El error es no conectar el contenido de tus plataformas con el descubrimiento de tu música en otras."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 4",
+          "titulo": "Descuidar el engagement real",
+          "body": "Centrarse solo en métricas superficiales en lugar de construir una conexión genuina con oyentes limita el crecimiento. Una comunidad fiel es el activo más valioso."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 5",
+          "titulo": "No entender el ciclo del fan",
+          "body": "Promocionar un lanzamiento como evento único sin planificar cómo mantener el interés post-lanzamiento hace que los oyentes se pierdan. Piensa en la retención."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Crea una estrategia sólida para conectar con tu audiencia",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-11-29/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-11-29/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-11-29/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-11-29/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-11-29/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-11-29/slide-06.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-11-29/slide-07.jpg"
       ],
       "metrics": null
     }

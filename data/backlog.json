@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T00:02:30.694Z",
+  "updated_at": "2026-11-29T19:59:59.394Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -11937,10 +11937,10 @@
       },
       "angulo": "Estrategias probadas para la promoción musical y la construcción de una comunidad de fans sólida, abarcando prelanzamiento, playlists y redes sociales.",
       "por_que": "Este es el núcleo de lo que necesita un artista independiente: cómo hacer que su música llegue a la gente y cómo mantenerlos interesados. Es aplicable de inmediato y de alta relevancia.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-10-09T22:54:43.222Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-11-29T19:59:59.394Z",
+      "post_id": "17983551474068214",
       "audience_type": "artista"
     },
     {
