@@ -60,6 +60,38 @@ function releaseLock() {
 
 // ── Orquestador ───────────────────────────────────────────────────────────
 
+// ── Post programado ───────────────────────────────────────────────────────
+// Un post ya revisado y aprobado a mano (ej. un caso de artista) se guarda en
+// data/scheduled/YYYY-MM-DD.json (fecha en hora de Chile). Si existe uno para
+// hoy, el ciclo lo usa TAL CUAL: no hace research, ni generate, ni supervisor
+// (regenerarlo con Gemini perdería las correcciones hechas a mano). Después
+// sigue el flujo normal: render → publish Instagram → borrador TikTok.
+// Si la idea ya figura como publicada (reintento del mismo día) o el archivo
+// es inválido, se ignora y se sigue con el flujo normal.
+function chileDate() {
+  return new Date().toLocaleDateString('en-CA', { timeZone: 'America/Santiago' });
+}
+
+function loadScheduledPost() {
+  const file = path.join(DATA_DIR, 'scheduled', `${chileDate()}.json`);
+  if (!fs.existsSync(file)) return null;
+  try {
+    const d = JSON.parse(fs.readFileSync(file, 'utf8'));
+    if (!d.carousel || !Array.isArray(d.carousel.slides) || !d.backlog_id) throw new Error('estructura inválida');
+    const idea = backlog.load().ideas.find(i => i.id === d.backlog_id);
+    if (idea && idea.status === 'published') {
+      log(`[agent] Post programado ${path.basename(file)} ya figura publicado — se sigue con el flujo normal.`);
+      return null;
+    }
+    d.week         = new Date().toISOString().slice(0, 10);
+    d.generated_at = new Date().toISOString();
+    return d;
+  } catch (e) {
+    log(`[agent] ⚠ Post programado inválido (${e.message}) — se sigue con el flujo normal.`);
+    return null;
+  }
+}
+
 async function run() {
   // Asegurar que existe el directorio de datos
   if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true });
@@ -90,6 +122,14 @@ async function run() {
       log(`[agent] ⚠ Ingesta de métricas falló (no crítico, continuando): ${insightsErr.message}`);
     }
 
+    const scheduled = loadScheduledPost();
+    let generateResult;
+    if (scheduled) {
+      currentPhase = 'Post programado';
+      generateResult = scheduled;
+      fs.writeFileSync(path.join(DATA_DIR, 'carousel_latest.json'), JSON.stringify(scheduled, null, 2), 'utf8');
+      log(`[agent] 📌 Post programado para hoy (${scheduled.scheduled_for || chileDate()}): "${scheduled.carousel.tema}" — se salta research/generate/supervisor (ya aprobado a mano).`);
+    } else {
     // ── Fase 1: Research ────────────────────────────────────────────────
     currentPhase = 'Fase 1: Research';
     log('[agent] Fase 1: Research...');
@@ -99,7 +139,7 @@ async function run() {
     // ── Fase 2: Generate ────────────────────────────────────────────────
     currentPhase = 'Fase 2: Generate';
     log('[agent] Fase 2: Generate...');
-    let generateResult = await generate();
+    generateResult = await generate();
     log(`[agent] ✓ Generate: "${generateResult.carousel.tema}" (score ${generateResult.winner_score})`);
 
     // ── Fase 2.5: Supervisor de calidad ──────────────────────────────────
@@ -153,6 +193,7 @@ async function run() {
       throw new Error(`Supervisor rechazó ${MAX_IDEAS_POR_DIA} ideas distintas (2 intentos cada una), no se publica nada hoy. Último rechazo: ${ultimoRechazo}`);
     }
     log('[agent] ✓ Supervisor aprobó el contenido.');
+    }
 
     // ── Fase 3: Render ──────────────────────────────────────────────────
     currentPhase = 'Fase 3: Render';
