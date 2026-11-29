@@ -9052,7 +9052,7 @@
     {
       "id": "poybqj",
       "title": "Cómo Akriila pasó de 104 mil a 583 mil oyentes mensuales en Spotify en 2024",
-      "description": "Caso real de crecimiento de una artista chilena underground en 2024, verificado con datos de Spotify y prensa real. Creció de 104.700 a 583.300 oyentes mensuales en Spotify durante 2024 (x5.6), según capturas históricas de archive.org. 6 factores documentados: (1) Impulso de prensa temprano — Rolling Stone la incluyó en su lista 'Latin Artists We're Rooting For in 2024' en enero de 2024, meses antes de lanzar su álbum. (2) Sonido que rompe el molde del género urbano chileno — mezcla pop alternativo, reggaetón industrial y drum & bass, parte de una generación que rechaza que el trap/reggaetón tenga una sola forma de sonar. (3) Colaboraciones internacionales reales — Milo J y Taichu (Argentina), Juicy BAE (España), Álvaro Díaz, LATIN MAFIA. (4) Equipo de producción profesional internacional para su álbum debut (Heartgaze, Vinco, Taiko, entre otros) — pasó de grabar sola en su pieza durante la pandemia (2020) a un proyecto con inversión real. (5) Un álbum insignia, no solo singles sueltos — 'Epistolares' (agosto 2024) funcionó como obra completa y coherente. (6) Conexión con la escena local — colaboró con Kidd Voodoo (ya establecido) en 'arreglo floral', cruzando audiencias dentro de Chile; ambos son de Maipú.",
+      "description": "Caso real de crecimiento de una artista chilena underground en 2024, verificado con datos de Spotify y prensa. Creció de 104.700 (enero 2024) a 583.300 (enero 2025) oyentes mensuales en Spotify (x5,6), según el historial público de oyentes de su perfil. 5 factores documentados: (1) Impulso de prensa temprano — Rolling Stone la incluyó en el puesto 16 de su lista \"19 Latin Artists We're Rooting For in 2024\" en enero de 2024, meses antes de lanzar su álbum. (2) Sonido que rompe el molde del género urbano chileno — mezcla pop alternativo, reggaetón industrial y drum & bass, parte de una generación que rechaza que el trap/reggaetón tenga una sola forma de sonar. (3) Una red de colaboraciones con la escena local — en 2024 compartió lanzamientos con más de 15 artistas distintos, casi todos de la escena chilena (Kidd Voodoo en \"arreglo floral\", Aqua VS, Bryartz, FaceBrooklyn, Francisco Victoria, Juan Lopez, El Bugg, Young Cister, Princesa Alba, Gianluca), y sumó voces de fuera de Chile en el álbum (TAICHU y Juicy BAE). (4) Un equipo de producción amplio para su álbum debut — \"epistolares\" tuvo ocho productores (Heartgaze, Vinco, Taiko, Red Fingers, Egobloy, entre otros), mientras que en la pandemia (2020) grababa sola en su pieza. (5) Un álbum insignia, no solo singles sueltos — \"epistolares\" (22 de agosto de 2024, 12 temas) funcionó como obra completa y coherente. NOTA INTERNA: los productores van en el factor de equipo, NUNCA como colaboración que aporta audiencia; no citar archive.org ni otra herramienta de investigación en el texto público.",
       "source": "manual",
       "source_url": "",
       "artist_name": "Akriila",
@@ -9073,7 +9073,8 @@
       "discovered_at": "2026-09-17T21:45:35.149Z",
       "published_at": null,
       "post_id": null,
-      "audience_type": "artista"
+      "audience_type": "artista",
+      "verified_notes": "2026-11-29: colaboraciones y álbum verificados contra la API de Spotify; Rolling Stone puesto 16 y productores verificados en prensa. Se quitaron Milo J, Álvaro Díaz y LATIN MAFIA (no están en lanzamientos de 2024)."
     },
     {
       "id": "gsxx6k",
