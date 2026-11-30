@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T19:59:59.394Z",
+  "updated_at": "2026-11-30T00:51:29.111Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -16062,10 +16062,10 @@
       },
       "angulo": "Guía rápida y esencial sobre los conceptos y pasos clave de mezcla y masterización para artistas y productores.",
       "por_que": "La mezcla y masterización son cruciales para la calidad del sonido de una canción. Una guía accesible es muy valiosa para artistas que buscan mejorar sus lanzamientos.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-10-11T22:27:07.491Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-11-30T00:51:29.111Z",
+      "post_id": "18141556342636801",
       "audience_type": "artista"
     },
     {
@@ -22488,6 +22488,32 @@
       "por_que": "Aborda un problema fundamental para artistas independientes en Latinoamérica: cómo conectar genuinamente con su audiencia y hacerla crecer. El enfoque en 'fan-building' es más específico que el marketing general.",
       "status": "pending",
       "discovered_at": "2026-11-21T23:36:04.236Z",
+      "published_at": null,
+      "post_id": null,
+      "audience_type": "artista"
+    },
+    {
+      "id": "rqcvnf",
+      "title": "What the F*ck to Actually Post for Content as a Music Artist Right Now",
+      "description": "The Anti-Marketing Era is changing how music artists should approach content, their music branding, music promotion, and music ...",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=0JkbRm-_caI",
+      "artist_name": null,
+      "artist_photo_url": null,
+      "artist_photo_credit": null,
+      "topic_tag": "marketing",
+      "is_promotional": false,
+      "score_total": 8.5,
+      "scores": {
+        "relevancia": 9,
+        "engagement": 8,
+        "diferenciador": 8,
+        "aplicabilidad": 9
+      },
+      "angulo": "Ofrece ideas concretas y directas sobre qué publicar en redes sociales para artistas musicales en la era actual, enfocándose en la autenticidad y la conexión.",
+      "por_que": "Los artistas independientes en Latinoamérica buscan constantemente estrategias efectivas y directas para promocionar su música y conectar con su audiencia. Este contenido aborda una necesidad común y crítica para su crecimiento.",
+      "status": "pending",
+      "discovered_at": "2026-11-30T00:50:08.073Z",
       "published_at": null,
       "post_id": null,
       "audience_type": "artista"
