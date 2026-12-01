@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T00:51:35.257Z",
+  "updated_at": "2026-12-01T08:45:58.121Z",
   "posts": [
     {
       "platform": "instagram",
@@ -4124,6 +4124,158 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-11-30/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-11-30/slide-06.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-11-30/slide-07.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-01T08:45:51.999Z",
+      "week": "2026-12-01",
+      "tema": "Cómo formar un equipo siendo artista emergente",
+      "topic_tag": "marketing",
+      "audience_type": "artista",
+      "formato": "ANTES Y DESPUÉS",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "xw2zhy",
+      "winner_score": 9.5,
+      "post_id": "18346134550258932",
+      "caption": "Construir tu equipo es tan crucial como tu música. Aquí van 5 roles clave que necesitas considerar. 👇\n\n#MusicaLatina #EquipoMusical #ArtistaIndependiente #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#EquipoMusical",
+        "#ArtistaIndependiente",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "5 Roles Clave Para Construir Tu Equipo Musical",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "El Manager Musical",
+          "body": "No se trata de un amigo que te consigue shows. Busca alguien con visión estratégica, contactos reales y capacidad de negociar contratos."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "El Productor Musical",
+          "body": "Es quien da forma a tu sonido. Busca un productor con experiencia en tu género y que entienda tu visión artística, no solo técnica."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "El Ingeniero de Mezcla",
+          "body": "Asegura que tus canciones suenen claras y potentes en cualquier sistema. Un buen ingeniero de mezcla en LATAM puede costar entre USD 80 y 250 por tema."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "El Ingeniero de Master",
+          "body": "El toque final. El máster asegura que tu canción cumpla los estándares técnicos para plataformas de streaming y radio. Es el último filtro."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "5",
+          "titulo": "El Manager de Redes / Community Manager",
+          "body": "Conecta tu propuesta musical con tu audiencia. Alguien que entienda cómo comunicar tu arte y construir comunidad, no solo postear."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Encuentra profesionales verificados en Kinda Club",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-01/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-01/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-01/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-01/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-01/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-01/slide-06.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-01/slide-07.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-01T08:45:58.121Z",
+      "week": "2026-12-01",
+      "tema": "Cómo formar un equipo siendo artista emergente",
+      "topic_tag": "marketing",
+      "audience_type": "artista",
+      "formato": "ANTES Y DESPUÉS",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "xw2zhy",
+      "winner_score": 9.5,
+      "post_id": "p_inbox_url~v2.7714253643343710229",
+      "caption": "Construir tu equipo es tan crucial como tu música. Aquí van 5 roles clave que necesitas considerar. 👇\n\n#MusicaLatina #EquipoMusical #ArtistaIndependiente #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#EquipoMusical",
+        "#ArtistaIndependiente",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "5 Roles Clave Para Construir Tu Equipo Musical",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "El Manager Musical",
+          "body": "No se trata de un amigo que te consigue shows. Busca alguien con visión estratégica, contactos reales y capacidad de negociar contratos."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "El Productor Musical",
+          "body": "Es quien da forma a tu sonido. Busca un productor con experiencia en tu género y que entienda tu visión artística, no solo técnica."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "El Ingeniero de Mezcla",
+          "body": "Asegura que tus canciones suenen claras y potentes en cualquier sistema. Un buen ingeniero de mezcla en LATAM puede costar entre USD 80 y 250 por tema."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "El Ingeniero de Master",
+          "body": "El toque final. El máster asegura que tu canción cumpla los estándares técnicos para plataformas de streaming y radio. Es el último filtro."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "5",
+          "titulo": "El Manager de Redes / Community Manager",
+          "body": "Conecta tu propuesta musical con tu audiencia. Alguien que entienda cómo comunicar tu arte y construir comunidad, no solo postear."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Encuentra profesionales verificados en Kinda Club",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-01/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-01/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-01/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-01/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-01/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-01/slide-06.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-01/slide-07.jpg"
       ],
       "metrics": null
     }

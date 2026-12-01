@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T00:51:29.111Z",
+  "updated_at": "2026-12-01T08:45:51.992Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -19340,10 +19340,10 @@
       },
       "angulo": "Guía práctica y directa para artistas emergentes sobre los roles clave, pasos y consejos para construir su equipo musical y potenciar su crecimiento.",
       "por_que": "Formar un equipo es un paso crucial para escalar una carrera musical independiente. Este contenido ofrece una hoja de ruta clara y aplicable para artistas que están dando sus primeros pasos.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-10-16T21:43:55.964Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-01T08:45:51.992Z",
+      "post_id": "18346134550258932",
       "audience_type": "artista"
     },
     {
@@ -22514,6 +22514,32 @@
       "por_que": "Los artistas independientes en Latinoamérica buscan constantemente estrategias efectivas y directas para promocionar su música y conectar con su audiencia. Este contenido aborda una necesidad común y crítica para su crecimiento.",
       "status": "pending",
       "discovered_at": "2026-11-30T00:50:08.073Z",
+      "published_at": null,
+      "post_id": null,
+      "audience_type": "artista"
+    },
+    {
+      "id": "tmfe7g",
+      "title": "This Google Ads Strategy Makes Spotify Streams Explode",
+      "description": "This Google Ads Strategy Makes Spotify Streams Explode #google #googleads #artist FOR BUSINESS INQUIRY - BRAND ...",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=1B4qsOrzVzY",
+      "artist_name": null,
+      "artist_photo_url": null,
+      "artist_photo_credit": null,
+      "topic_tag": "distribucion",
+      "is_promotional": false,
+      "score_total": 8,
+      "scores": {
+        "relevancia": 8,
+        "engagement": 8,
+        "diferenciador": 7,
+        "aplicabilidad": 9
+      },
+      "angulo": "Estrategia específica de Google Ads para aumentar streams en Spotify, enfocada en la audiencia de Latinoamérica.",
+      "por_que": "La promoción de música en plataformas de streaming es crucial para artistas independientes. Una estrategia clara y aplicable de Google Ads puede generar un impacto directo en su alcance y oyentes.",
+      "status": "pending",
+      "discovered_at": "2026-12-01T08:44:43.372Z",
       "published_at": null,
       "post_id": null,
       "audience_type": "artista"
