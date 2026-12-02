@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T08:45:58.121Z",
+  "updated_at": "2026-12-02T15:20:06.378Z",
   "posts": [
     {
       "platform": "instagram",
@@ -4276,6 +4276,158 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-01/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-01/slide-06.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-01/slide-07.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-02T15:19:59.593Z",
+      "week": "2026-12-02",
+      "tema": "¿Cómo vivir de ser productor musical? Descubre el camino",
+      "topic_tag": "monetizacion",
+      "audience_type": "profesional",
+      "formato": "CHECKLIST DE VERIFICACIÓN",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "bww6nz",
+      "winner_score": 8.5,
+      "post_id": "18403491448200506",
+      "caption": "Muchos productores viven de su trabajo sin necesidad de tener hits globales.\nAquí te decimos cómo. 👇\n\n#MusicaLatina #ProduccionMusical #NetworkingMusical #Kinda #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#ProduccionMusical",
+        "#NetworkingMusicalKinda",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Vivir de producir: sin fama ni millones de streams",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Define tu nicho de mercado",
+          "body": "No intentes abarcar todo. Especialízate en géneros o servicios específicos (mezcla,\nmastering, producción para artistas independientes) para atraer clientes que busquen\nexactamente tu expertise."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Establece tarifas claras",
+          "body": "Una mezcla profesional en LATAM puede ir de USD 80 a 250 por canción.\nCotiza con base en tu experiencia y el valor que aportas, no por hora."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Crea un portafolio sólido",
+          "body": "Muestra tus mejores trabajos, idealmente en diferentes géneros si tu nicho es amplio.\nUn portafolio curado en Kinda Club (kindaclub.com) es tu mejor carta de presentación."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Busca clientes activamente",
+          "body": "Contacta artistas emergentes o independientes con demos que creas que puedes potenciar.\nUsa plataformas como Kinda Club para encontrar y contactar perfiles."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "5",
+          "titulo": "Entiende los contratos",
+          "body": "Si un contrato dice territorio mundial y a perpetuidad, significa que no recuperas el\nmáster. Revisa cláusulas de exclusividad y derechos de uso antes de firmar."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Construye tu carrera paso a paso",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-02/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-02/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-02/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-02/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-02/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-02/slide-06.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-02/slide-07.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-02T15:20:06.378Z",
+      "week": "2026-12-02",
+      "tema": "¿Cómo vivir de ser productor musical? Descubre el camino",
+      "topic_tag": "monetizacion",
+      "audience_type": "profesional",
+      "formato": "CHECKLIST DE VERIFICACIÓN",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "bww6nz",
+      "winner_score": 8.5,
+      "post_id": "p_inbox_url~v2.7714726596770351124",
+      "caption": "Muchos productores viven de su trabajo sin necesidad de tener hits globales.\nAquí te decimos cómo. 👇\n\n#MusicaLatina #ProduccionMusical #NetworkingMusical #Kinda #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#ProduccionMusical",
+        "#NetworkingMusicalKinda",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Vivir de producir: sin fama ni millones de streams",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Define tu nicho de mercado",
+          "body": "No intentes abarcar todo. Especialízate en géneros o servicios específicos (mezcla,\nmastering, producción para artistas independientes) para atraer clientes que busquen\nexactamente tu expertise."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Establece tarifas claras",
+          "body": "Una mezcla profesional en LATAM puede ir de USD 80 a 250 por canción.\nCotiza con base en tu experiencia y el valor que aportas, no por hora."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Crea un portafolio sólido",
+          "body": "Muestra tus mejores trabajos, idealmente en diferentes géneros si tu nicho es amplio.\nUn portafolio curado en Kinda Club (kindaclub.com) es tu mejor carta de presentación."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Busca clientes activamente",
+          "body": "Contacta artistas emergentes o independientes con demos que creas que puedes potenciar.\nUsa plataformas como Kinda Club para encontrar y contactar perfiles."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "5",
+          "titulo": "Entiende los contratos",
+          "body": "Si un contrato dice territorio mundial y a perpetuidad, significa que no recuperas el\nmáster. Revisa cláusulas de exclusividad y derechos de uso antes de firmar."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Construye tu carrera paso a paso",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-02/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-02/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-02/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-02/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-02/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-02/slide-06.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-02/slide-07.jpg"
       ],
       "metrics": null
     }
