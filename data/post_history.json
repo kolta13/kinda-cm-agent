@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T15:20:06.378Z",
+  "updated_at": "2026-12-03T20:00:39.363Z",
   "posts": [
     {
       "platform": "instagram",
@@ -4428,6 +4428,82 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-02/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-02/slide-06.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-02/slide-07.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-03T20:00:39.363Z",
+      "week": "2026-12-03",
+      "tema": "Cómo salir de un contrato discográfico sin arruinarte",
+      "topic_tag": "networking",
+      "audience_type": "artista",
+      "formato": "PASO A PASO",
+      "cta_mode": "directo",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "t15rz8",
+      "winner_score": 9.5,
+      "post_id": "17888792202512633",
+      "caption": "Salir de un contrato discográfico es posible, pero requiere estrategia. 👇\n\n#MusicaLatina #ContratosMusicales #DerechoMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#ContratosMusicales",
+        "#DerechoMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Rescindir un contrato discográfico sin perder tu carrera",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Revisa tu contrato a fondo",
+          "body": "Identifica cláusulas de rescisión, duración, territorios y derechos de máster. Un contrato a perpetuidad limita tu manejo futuro."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Documenta incumplimientos",
+          "body": "Registra fechas de lanzamientos no cumplidos, falta de apoyo promocional o pagos de regalías atrasados. Son bases para negociación."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Busca asesoría legal especializada",
+          "body": "Abogados con experiencia en industria musical te guían. Un error aquí puede costar miles en deudas o pérdida de másters."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Negocia la salida o compra",
+          "body": "Evalúa si puedes comprar tu máster o negociar una rescisión anticipada. El costo varía, pero es una inversión en tu futuro."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "5",
+          "titulo": "Considera la quiebra de la discográfica",
+          "body": "Si la compañía está en bancarrota, puede haber vías legales para recuperar derechos. Consulta la legislación local."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Busca equipo legal en nuestro catálogo",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-03/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-03/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-03/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-03/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-03/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-03/slide-06.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-03/slide-07.jpg"
       ],
       "metrics": null
     }

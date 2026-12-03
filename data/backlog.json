@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T15:19:59.584Z",
+  "updated_at": "2026-12-03T20:00:39.355Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -21394,10 +21394,10 @@
       },
       "angulo": "Estrategias prácticas y financieras para que los artistas puedan rescindir contratos discográficos de manera legal y sin sufrir graves consecuencias económicas.",
       "por_que": "Aborda una de las pesadillas más comunes de los artistas: estar atrapados en contratos desfavorables. Ofrece soluciones concretas a un problema crítico.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-10-20T21:53:59.133Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-03T20:00:39.355Z",
+      "post_id": "17888792202512633",
       "audience_type": "artista"
     },
     {
