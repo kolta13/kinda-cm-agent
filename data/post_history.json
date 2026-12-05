@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:00:39.363Z",
+  "updated_at": "2026-12-05T01:25:12.513Z",
   "posts": [
     {
       "platform": "instagram",
@@ -4504,6 +4504,158 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-03/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-03/slide-06.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-03/slide-07.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-05T01:25:05.098Z",
+      "week": "2026-12-05",
+      "tema": "Cómo llegar a miles de oyentes en Spotify sin dinero",
+      "topic_tag": "distribucion",
+      "audience_type": "artista",
+      "formato": "ERROR Y CONSECUENCIA",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "cbhxwl",
+      "winner_score": 9.5,
+      "post_id": "18106388186380242",
+      "caption": "Miles de oyentes en Spotify no requieren un presupuesto gigante. Solo estrategia y conocimiento. 👇\n\n#MusicaIndependiente #SpotifyParaArtistas #PromocionMusical #KindaClub",
+      "hashtags": [
+        "#MusicaIndependiente",
+        "#SpotifyParaArtistas",
+        "#PromocionMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Errores que te impiden crecer en oyentes sin presupuesto",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 1",
+          "titulo": "Ignorar el pitch a playlists editoriales",
+          "body": "No postular tus temas a playlists editoriales de Spotify. El pitch se hace 7 días antes del lanzamiento en Spotify for Artists, y es tu única vía directa a curadores."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 2",
+          "titulo": "Falta de contenido de valor en redes",
+          "body": "Compartir solo el link de Spotify sin contexto. Crea clips cortos mostrando el proceso, la inspiración, o fragmentos de tu música para atraer oyentes genuinos."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 3",
+          "titulo": "No colaborar con otros artistas",
+          "body": "Creer que cada lanzamiento es un esfuerzo en solitario. Colaborar con artistas de tu mismo nicho amplía tu alcance a nuevas audiencias que ya consumen música similar."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 4",
+          "titulo": "Desconocer el algoritmo de Spotify",
+          "body": "Pensar que los streams vienen solos. El algoritmo prioriza la retención y las señales de descubrimiento. Fomenta que tus oyentes completen las canciones."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 5",
+          "titulo": "No usar la data de Spotify for Artists",
+          "body": "Ignorar las métricas y el comportamiento de tu audiencia. Revisa qué canciones funcionan mejor, de dónde vienen tus oyentes y ajusta tu estrategia."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Guarda este post para tu próximo lanzamiento",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-05/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-05/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-05/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-05/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-05/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-05/slide-06.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-05/slide-07.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-05T01:25:12.513Z",
+      "week": "2026-12-05",
+      "tema": "Cómo llegar a miles de oyentes en Spotify sin dinero",
+      "topic_tag": "distribucion",
+      "audience_type": "artista",
+      "formato": "ERROR Y CONSECUENCIA",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "cbhxwl",
+      "winner_score": 9.5,
+      "post_id": "p_inbox_url~v2.7715624621457901569",
+      "caption": "Miles de oyentes en Spotify no requieren un presupuesto gigante. Solo estrategia y conocimiento. 👇\n\n#MusicaIndependiente #SpotifyParaArtistas #PromocionMusical #KindaClub",
+      "hashtags": [
+        "#MusicaIndependiente",
+        "#SpotifyParaArtistas",
+        "#PromocionMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Errores que te impiden crecer en oyentes sin presupuesto",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 1",
+          "titulo": "Ignorar el pitch a playlists editoriales",
+          "body": "No postular tus temas a playlists editoriales de Spotify. El pitch se hace 7 días antes del lanzamiento en Spotify for Artists, y es tu única vía directa a curadores."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 2",
+          "titulo": "Falta de contenido de valor en redes",
+          "body": "Compartir solo el link de Spotify sin contexto. Crea clips cortos mostrando el proceso, la inspiración, o fragmentos de tu música para atraer oyentes genuinos."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 3",
+          "titulo": "No colaborar con otros artistas",
+          "body": "Creer que cada lanzamiento es un esfuerzo en solitario. Colaborar con artistas de tu mismo nicho amplía tu alcance a nuevas audiencias que ya consumen música similar."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 4",
+          "titulo": "Desconocer el algoritmo de Spotify",
+          "body": "Pensar que los streams vienen solos. El algoritmo prioriza la retención y las señales de descubrimiento. Fomenta que tus oyentes completen las canciones."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 5",
+          "titulo": "No usar la data de Spotify for Artists",
+          "body": "Ignorar las métricas y el comportamiento de tu audiencia. Revisa qué canciones funcionan mejor, de dónde vienen tus oyentes y ajusta tu estrategia."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Guarda este post para tu próximo lanzamiento",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-05/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-05/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-05/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-05/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-05/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-05/slide-06.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-05/slide-07.jpg"
       ],
       "metrics": null
     }

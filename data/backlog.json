@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:00:39.355Z",
+  "updated_at": "2026-12-05T01:25:05.092Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -16300,7 +16300,9 @@
       "discovered_at": "2026-10-11T22:27:07.492Z",
       "published_at": null,
       "post_id": null,
-      "audience_type": "artista"
+      "audience_type": "artista",
+      "supervisor_strikes": 1,
+      "last_supervisor_rejection": "[Regla 7] La portada promete una guía práctica para montar un home studio, pero los títulos de los slides 2, 3, 4 y 5 describen errores comunes en lugar de pasos a seguir."
     },
     {
       "id": "y5p438",
@@ -17648,10 +17650,10 @@
       },
       "angulo": "Ofrece estrategias concretas para aumentar la visibilidad y el número de oyentes en Spotify de forma orgánica y sin inversión económica.",
       "por_que": "Aborda directamente la meta de muchos artistas independientes: crecer en plataformas de streaming sin gastar dinero, lo cual es altamente valioso.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-10-11T22:27:07.496Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-05T01:25:05.092Z",
+      "post_id": "18106388186380242",
       "audience_type": "artista",
       "supervisor_strikes": 1,
       "last_supervisor_rejection": "[Regla 7] El título del slide 'Esperar que la viralidad suceda sola' describe una mala práctica o un mito sin que la portada haya anunciado que el post trata de errores o mitos. | [Regla 7] El título del slide 'Publicar sin estrategia de lanzamiento' describe una mala práctica o un mito sin que la portada haya anunciado que el post trata de errores o mitos. | [Regla 7] El título del slide 'Ignorar el poder de tu audiencia actual' describe una mala práctica o un mito sin que la portada haya anunciado que el post trata de errores o mitos. | [Regla 7] El título del slide 'No colaborar con otros artistas' describe una mala práctica o un mito sin que la portada haya anunciado que el post trata de errores o mitos. | [Regla 7] El título del slide 'Creer que solo las playlists importan' describe una mala práctica o un mito sin que la portada haya anunciado que el post trata de errores o mitos."
