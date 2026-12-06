@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T01:25:05.092Z",
+  "updated_at": "2026-12-06T00:36:07.803Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -16296,10 +16296,10 @@
       },
       "angulo": "Guía práctica para montar un home studio funcional con presupuesto limitado.",
       "por_que": "La creación de un home studio accesible es una necesidad para muchos artistas independientes en LATAM. Este tema tiene alta relevancia y aplicabilidad.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-10-11T22:27:07.492Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-06T00:36:07.803Z",
+      "post_id": "18115642178237757",
       "audience_type": "artista",
       "supervisor_strikes": 1,
       "last_supervisor_rejection": "[Regla 7] La portada promete una guía práctica para montar un home studio, pero los títulos de los slides 2, 3, 4 y 5 describen errores comunes en lugar de pasos a seguir."
@@ -22542,6 +22542,32 @@
       "por_que": "La promoción de música en plataformas de streaming es crucial para artistas independientes. Una estrategia clara y aplicable de Google Ads puede generar un impacto directo en su alcance y oyentes.",
       "status": "pending",
       "discovered_at": "2026-12-01T08:44:43.372Z",
+      "published_at": null,
+      "post_id": null,
+      "audience_type": "artista"
+    },
+    {
+      "id": "pt5h15",
+      "title": "Cómo crecer como artista SIN depender de Spotify (8 estrategias prácticas)",
+      "description": "Cómo crecer en la música sin depender de Spotify? Algo que nos preguntan con cada vez más frecuencia, y no necesariamente ...",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=MoZgpm6Wmk8",
+      "artist_name": null,
+      "artist_photo_url": null,
+      "artist_photo_credit": null,
+      "topic_tag": "distribucion",
+      "is_promotional": false,
+      "score_total": 8.5,
+      "scores": {
+        "relevancia": 9,
+        "engagement": 8,
+        "diferenciador": 8,
+        "aplicabilidad": 9
+      },
+      "angulo": "Ofrecer estrategias concretas para que los artistas independientes de Latinoamérica diversifiquen sus fuentes de crecimiento más allá de las plataformas de streaming.",
+      "por_que": "Muchos artistas emergentes buscan alternativas para no depender exclusivamente de Spotify. Este contenido les brinda herramientas prácticas y aplicables para construir su carrera musical en la región.",
+      "status": "pending",
+      "discovered_at": "2026-12-06T00:34:51.202Z",
       "published_at": null,
       "post_id": null,
       "audience_type": "artista"

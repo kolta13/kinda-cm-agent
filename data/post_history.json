@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T01:25:12.513Z",
+  "updated_at": "2026-12-06T00:36:13.950Z",
   "posts": [
     {
       "platform": "instagram",
@@ -4656,6 +4656,158 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-05/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-05/slide-06.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-05/slide-07.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-06T00:36:07.812Z",
+      "week": "2026-12-06",
+      "tema": "Estoy pelao doble: cómo armar un home studio sin gastar de más",
+      "topic_tag": "general",
+      "audience_type": "artista",
+      "formato": "DESGLOSE DE UN NÚMERO",
+      "cta_mode": "directo",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "844fl0",
+      "winner_score": 9.5,
+      "post_id": "18115642178237757",
+      "caption": "Armar un estudio en casa no tiene por qué ser un gasto impagable. Enfócate en lo esencial. 👇\n\n#MusicaLatina #HomeStudio #ProduccionMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#HomeStudio",
+        "#ProduccionMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Arma tu estudio funcional sin romper el banco",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Define tu objetivo real",
+          "body": "Prioriza equipo según lo que más harás. ¿Grabar voces, componer beats, o mezclar? No compres por comprar, enfócate en la función principal."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Prioriza tu interfaz de audio",
+          "body": "Una interfaz decente (2 canales, 24bit/48kHz) es clave. Marcas como Focusrite, Behringer o Presonus ofrecen modelos funcionales entre USD 100 y 200."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Micrófono versátil y económico",
+          "body": "Un condensador de diafragma grande para voces (ej. Audio-Technica AT2020) o un dinámico para instrumentos (ej. Shure SM57) cubren mucho terreno por menos de USD 150."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Monitores de estudio accesibles",
+          "body": "Busca monitores de campo cercano (ej. KRK Rokit, PreSonus Eris) en el rango de USD 200-300 el par. La precisión en la escucha es fundamental."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "5",
+          "titulo": "Software y cables esenciales",
+          "body": "Un DAW gratuito (GarageBand, Cakewalk) o económico (Reaper, FL Studio Fruity Edition) y cables XLR (XLR a XLR) de calidad decente para las conexiones."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Busca equipo y profesionales en Kinda Club",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-06/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-06/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-06/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-06/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-06/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-06/slide-06.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-06/slide-07.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-06T00:36:13.950Z",
+      "week": "2026-12-06",
+      "tema": "Estoy pelao doble: cómo armar un home studio sin gastar de más",
+      "topic_tag": "general",
+      "audience_type": "artista",
+      "formato": "DESGLOSE DE UN NÚMERO",
+      "cta_mode": "directo",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "844fl0",
+      "winner_score": 9.5,
+      "post_id": "p_inbox_url~v2.7715983310778648597",
+      "caption": "Armar un estudio en casa no tiene por qué ser un gasto impagable. Enfócate en lo esencial. 👇\n\n#MusicaLatina #HomeStudio #ProduccionMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#HomeStudio",
+        "#ProduccionMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Arma tu estudio funcional sin romper el banco",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Define tu objetivo real",
+          "body": "Prioriza equipo según lo que más harás. ¿Grabar voces, componer beats, o mezclar? No compres por comprar, enfócate en la función principal."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Prioriza tu interfaz de audio",
+          "body": "Una interfaz decente (2 canales, 24bit/48kHz) es clave. Marcas como Focusrite, Behringer o Presonus ofrecen modelos funcionales entre USD 100 y 200."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Micrófono versátil y económico",
+          "body": "Un condensador de diafragma grande para voces (ej. Audio-Technica AT2020) o un dinámico para instrumentos (ej. Shure SM57) cubren mucho terreno por menos de USD 150."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Monitores de estudio accesibles",
+          "body": "Busca monitores de campo cercano (ej. KRK Rokit, PreSonus Eris) en el rango de USD 200-300 el par. La precisión en la escucha es fundamental."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "5",
+          "titulo": "Software y cables esenciales",
+          "body": "Un DAW gratuito (GarageBand, Cakewalk) o económico (Reaper, FL Studio Fruity Edition) y cables XLR (XLR a XLR) de calidad decente para las conexiones."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Busca equipo y profesionales en Kinda Club",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-06/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-06/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-06/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-06/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-06/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-06/slide-06.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-06/slide-07.jpg"
       ],
       "metrics": null
     }
