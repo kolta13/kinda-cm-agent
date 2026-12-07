@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T00:36:13.950Z",
+  "updated_at": "2026-12-07T00:41:51.725Z",
   "posts": [
     {
       "platform": "instagram",
@@ -4808,6 +4808,158 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-06/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-06/slide-06.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-06/slide-07.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-07T00:41:44.900Z",
+      "week": "2026-12-07",
+      "tema": "Videoclip con $0 presupuesto: cómo lograrlo paso a paso",
+      "topic_tag": "video_viral",
+      "audience_type": "artista",
+      "formato": "ANTES Y DESPUÉS",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "bs5rdu",
+      "winner_score": 9,
+      "post_id": "18049790894834150",
+      "caption": "Conectar con el equipo correcto es el primer paso para que tu visión cobre vida, sin importar el presupuesto. 👇\n\n#MusicaLatina #VideoclipIndependiente #ProduccionMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#VideoclipIndependiente",
+        "#ProduccionMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Crea tu videoclip sin gastar un peso: el plan real",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "El equipo: tu mejor inversión",
+          "body": "Busca amigos creativos, otros músicos o directores con ganas de sumar a su portafolio. El pago es la experiencia compartida y el resultado final."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Locaciones y permisos",
+          "body": "Usa espacios que conozcas: casas de amigos, parques públicos con permiso previo, o negocios locales que te permitan grabar a cambio de mención."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Equipo técnico: busca prestado",
+          "body": "Tu celular graba en 4K. Pide prestado luces, trípodes o lentes a amigos. La clave es la creatividad para adaptarte a lo que tienes."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Planificación: guion y storyboard",
+          "body": "Un guion y storyboard claros optimizan el tiempo de rodaje. Todos saben qué hacer, reduciendo improvisaciones costosas en tiempo y recursos."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "5",
+          "titulo": "Edición colaborativa",
+          "body": "Si no editas tú, busca un amigo editor. A cambio de su trabajo, ofrécele créditos claros y la posibilidad de sumar el clip a su portafolio."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "La creatividad no tiene precio, solo equipo",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-07/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-07/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-07/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-07/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-07/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-07/slide-06.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-07/slide-07.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-07T00:41:51.724Z",
+      "week": "2026-12-07",
+      "tema": "Videoclip con $0 presupuesto: cómo lograrlo paso a paso",
+      "topic_tag": "video_viral",
+      "audience_type": "artista",
+      "formato": "ANTES Y DESPUÉS",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "bs5rdu",
+      "winner_score": 9,
+      "post_id": "p_inbox_url~v2.7716355386726631442",
+      "caption": "Conectar con el equipo correcto es el primer paso para que tu visión cobre vida, sin importar el presupuesto. 👇\n\n#MusicaLatina #VideoclipIndependiente #ProduccionMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#VideoclipIndependiente",
+        "#ProduccionMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Crea tu videoclip sin gastar un peso: el plan real",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "El equipo: tu mejor inversión",
+          "body": "Busca amigos creativos, otros músicos o directores con ganas de sumar a su portafolio. El pago es la experiencia compartida y el resultado final."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Locaciones y permisos",
+          "body": "Usa espacios que conozcas: casas de amigos, parques públicos con permiso previo, o negocios locales que te permitan grabar a cambio de mención."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Equipo técnico: busca prestado",
+          "body": "Tu celular graba en 4K. Pide prestado luces, trípodes o lentes a amigos. La clave es la creatividad para adaptarte a lo que tienes."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Planificación: guion y storyboard",
+          "body": "Un guion y storyboard claros optimizan el tiempo de rodaje. Todos saben qué hacer, reduciendo improvisaciones costosas en tiempo y recursos."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "5",
+          "titulo": "Edición colaborativa",
+          "body": "Si no editas tú, busca un amigo editor. A cambio de su trabajo, ofrécele créditos claros y la posibilidad de sumar el clip a su portafolio."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "La creatividad no tiene precio, solo equipo",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-07/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-07/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-07/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-07/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-07/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-07/slide-06.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-07/slide-07.jpg"
       ],
       "metrics": null
     }
