@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T00:41:51.725Z",
+  "updated_at": "2026-12-08T06:17:19.230Z",
   "posts": [
     {
       "platform": "instagram",
@@ -4960,6 +4960,144 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-07/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-07/slide-06.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-07/slide-07.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-08T06:17:12.847Z",
+      "week": "2026-12-08",
+      "tema": "Aprende a Monetizar tu Música de Forma Profesional",
+      "topic_tag": "monetizacion",
+      "audience_type": "artista",
+      "formato": "CHECKLIST DE VERIFICACIÓN",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "t34qia",
+      "winner_score": 9.5,
+      "post_id": "17922426483263589",
+      "caption": "Si no registras tu obra, alguien más las cobra por ti. 👇\n\n#MusicaLatina #RegaliasMusicales #DerechosDeAutor #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#RegaliasMusicales",
+        "#DerechosDeAutor",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Registra tu obra: asegura tus regalías o alguien más las cobra",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Registro de obra: el primer paso",
+          "body": "Sin registro formal, tus derechos son difusos. Asegura la titularidad de tus composiciones y fonogramas ante entidades oficiales para poder reclamar tus regalías."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Monetización por fonograma (master)",
+          "body": "Cada reproducción en streaming, cada licencia de uso, genera dinero para el titular del máster. Sin registro, este ingreso va a quien no corresponde."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Monetización por composición (publishing)",
+          "body": "Las regalías de publicación (sync, performance, mechanical) también requieren registro. Asegura que tus letras y melodías generen ingresos pasivos a largo plazo."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Contratos y licencias: claridad territorial",
+          "body": "Un contrato mundial a perpetuidad te ata. Revisa la cláusula territorial y temporal. Si no puedes relicenciar en el futuro, pierdes control y oportunidades."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Asegura tus ingresos: registra y licita con estrategia",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-08/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-08/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-08/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-08/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-08/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-08/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-08T06:17:19.230Z",
+      "week": "2026-12-08",
+      "tema": "Aprende a Monetizar tu Música de Forma Profesional",
+      "topic_tag": "monetizacion",
+      "audience_type": "artista",
+      "formato": "CHECKLIST DE VERIFICACIÓN",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "t34qia",
+      "winner_score": 9.5,
+      "post_id": "p_inbox_url~v2.7716812891441367046",
+      "caption": "Si no registras tu obra, alguien más las cobra por ti. 👇\n\n#MusicaLatina #RegaliasMusicales #DerechosDeAutor #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#RegaliasMusicales",
+        "#DerechosDeAutor",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Registra tu obra: asegura tus regalías o alguien más las cobra",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Registro de obra: el primer paso",
+          "body": "Sin registro formal, tus derechos son difusos. Asegura la titularidad de tus composiciones y fonogramas ante entidades oficiales para poder reclamar tus regalías."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Monetización por fonograma (master)",
+          "body": "Cada reproducción en streaming, cada licencia de uso, genera dinero para el titular del máster. Sin registro, este ingreso va a quien no corresponde."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Monetización por composición (publishing)",
+          "body": "Las regalías de publicación (sync, performance, mechanical) también requieren registro. Asegura que tus letras y melodías generen ingresos pasivos a largo plazo."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Contratos y licencias: claridad territorial",
+          "body": "Un contrato mundial a perpetuidad te ata. Revisa la cláusula territorial y temporal. Si no puedes relicenciar en el futuro, pierdes control y oportunidades."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Asegura tus ingresos: registra y licita con estrategia",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-08/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-08/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-08/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-08/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-08/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-08/slide-06.jpg"
       ],
       "metrics": null
     }
