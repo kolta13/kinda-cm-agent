@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T06:17:12.836Z",
+  "updated_at": "2026-12-09T03:56:04.473Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -22571,6 +22571,52 @@
       "published_at": null,
       "post_id": null,
       "audience_type": "artista"
+    },
+    {
+      "id": "9v3qo7",
+      "title": "No puedo vivir sin ti - Sello de la cumbia FT Octavio Jota",
+      "description": "",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=FYyyltJ4epA",
+      "artist_name": null,
+      "artist_photo_url": null,
+      "artist_photo_credit": null,
+      "topic_tag": "networking",
+      "is_promotional": false,
+      "score_total": 8.5,
+      "scores": {
+        "relevancia": 9,
+        "engagement": 8,
+        "diferenciador": 8,
+        "aplicabilidad": 9
+      },
+      "angulo": "Análisis del proceso de colaboración y lanzamiento de la canción 'No puedo vivir sin ti' entre Sello de la Cumbia y Octavio Jota.",
+      "por_que": "Esta idea funciona porque se enfoca en un lanzamiento concreto de artistas latinoamericanos, mostrando un caso de estudio aplicable a otros artistas independientes en su proceso de colaboración y distribución.",
+      "status": "pending",
+      "discovered_at": "2026-12-09T03:56:02.719Z",
+      "published_at": null,
+      "post_id": null,
+      "audience_type": "artista"
+    },
+    {
+      "id": "5i2jmz",
+      "title": "No puedo vivir sin ti (feat. Octavio J)",
+      "description": "Provided to YouTube by DistroKid No puedo vivir sin ti (feat. Octavio J) · Sello de la cumbia · Octavio J No puedo vivir sin ti (feat.",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=cC3oa8AUZmU",
+      "artist_name": null,
+      "artist_photo_url": null,
+      "artist_photo_credit": null,
+      "topic_tag": "distribucion",
+      "is_promotional": false,
+      "score_total": null,
+      "scores": null,
+      "angulo": null,
+      "por_que": null,
+      "status": "pending",
+      "discovered_at": "2026-12-09T03:56:02.720Z",
+      "published_at": null,
+      "post_id": null
     }
   ]
 }
