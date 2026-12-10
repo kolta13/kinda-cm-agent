@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:56:04.473Z",
+  "updated_at": "2026-12-10T07:55:40.933Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -15238,7 +15238,9 @@
       "discovered_at": "2026-10-11T22:27:07.490Z",
       "published_at": null,
       "post_id": null,
-      "audience_type": "profesional"
+      "audience_type": "profesional",
+      "supervisor_strikes": 1,
+      "last_supervisor_rejection": "[Regla 7] La portada promete una estrategia para vender beats, pero los títulos de los slides 2, 3, 4 y 6 describen malas prácticas o errores ('Subir y esperar', 'YouTube como única fuente', 'Precios bajos atraen', 'Vender es solo subir') sin que la portada anuncie explícitamente que el post trata de errores o mitos."
     },
     {
       "id": "w191fm",
@@ -16900,7 +16902,9 @@
       "discovered_at": "2026-10-11T22:27:07.494Z",
       "published_at": null,
       "post_id": null,
-      "audience_type": "profesional"
+      "audience_type": "profesional",
+      "supervisor_strikes": 1,
+      "last_supervisor_rejection": "[Regla 7] La portada no anuncia explícitamente que el post trata de errores o mitos, pero el slide 2 'La IA creó el 100% de la obra' y el slide 3 'Usar IA es un atajo al registro' suenan a malas prácticas o afirmaciones falsas que el lector necesita desmentir. | [Regla 7] El título 'Mezclar IA con tu voz es suficiente' suena a una afirmación falsa o mala práctica que el lector necesita desmentir, ya que la portada no anunció que el post trata de mitos."
     },
     {
       "id": "vvv7hv",
@@ -22609,14 +22613,46 @@
       "artist_photo_credit": null,
       "topic_tag": "distribucion",
       "is_promotional": false,
-      "score_total": null,
-      "scores": null,
-      "angulo": null,
-      "por_que": null,
+      "score_total": 4,
+      "scores": {
+        "relevancia": 3,
+        "engagement": 5,
+        "diferenciador": 3,
+        "aplicabilidad": 4
+      },
+      "angulo": "Análisis de una colaboración específica y su proceso de lanzamiento, destacando la participación de DistroKid.",
+      "por_que": "Esta idea es muy específica de un lanzamiento y no ofrece lecciones generales aplicables a la mayoría de artistas independientes en Latinoamérica. Su relevancia se limita a los involucrados directos.",
       "status": "pending",
       "discovered_at": "2026-12-09T03:56:02.720Z",
       "published_at": null,
-      "post_id": null
+      "post_id": null,
+      "audience_type": "artista"
+    },
+    {
+      "id": "7t0h02",
+      "title": "Cuál es la mejor distribuidora (ACTUALIZADO)",
+      "description": "La mejor distribuidora no existe, ¿sabes por qué? porque no hay una única solución correcta para todos. La mejor distribuidora ...",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=nQdUNsgpk0g",
+      "artist_name": null,
+      "artist_photo_url": null,
+      "artist_photo_credit": null,
+      "topic_tag": "distribucion",
+      "is_promotional": false,
+      "score_total": 8.5,
+      "scores": {
+        "relevancia": 9,
+        "engagement": 9,
+        "diferenciador": 8,
+        "aplicabilidad": 8
+      },
+      "angulo": "Comparativa y análisis de las distribuidoras digitales, explicando que la 'mejor' depende de las necesidades y objetivos individuales de cada artista.",
+      "por_que": "Es un tema crucial para artistas independientes que buscan optimizar su distribución. El ángulo de que no hay una única 'mejor' es diferenciador y aplicable a toda la región, incluyendo Chile.",
+      "status": "pending",
+      "discovered_at": "2026-12-10T07:55:27.763Z",
+      "published_at": null,
+      "post_id": null,
+      "audience_type": "artista"
     }
   ]
 }
