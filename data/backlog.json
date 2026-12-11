@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T07:55:40.933Z",
+  "updated_at": "2026-12-11T09:27:24.604Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -15130,10 +15130,10 @@
       },
       "angulo": "Estrategias efectivas para que productores musicales y otros profesionales consigan clientes incluso sin tener un gran reconocimiento.",
       "por_que": "Este es un dolor clave para profesionales emergentes en Latinoamérica. Ofrece soluciones directas y aplicables para la captación de clientes y la generación de ingresos.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-10-11T22:27:07.489Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-11T09:27:24.604Z",
+      "post_id": "18078984575756792",
       "audience_type": "profesional"
     },
     {
@@ -22650,6 +22650,32 @@
       "por_que": "Es un tema crucial para artistas independientes que buscan optimizar su distribución. El ángulo de que no hay una única 'mejor' es diferenciador y aplicable a toda la región, incluyendo Chile.",
       "status": "pending",
       "discovered_at": "2026-12-10T07:55:27.763Z",
+      "published_at": null,
+      "post_id": null,
+      "audience_type": "artista"
+    },
+    {
+      "id": "2jwbsj",
+      "title": "The Spotify Release Strategy Behind Millions of Streams",
+      "description": "All My Music Marketing & Business Books on Amazon https://amzn.to/4eNzRjf Hypeddit 7 day trial https://hypeddit.com/r/manafest ...",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=S76lO3JnX7A",
+      "artist_name": null,
+      "artist_photo_url": null,
+      "artist_photo_credit": null,
+      "topic_tag": "distribucion",
+      "is_promotional": false,
+      "score_total": 8,
+      "scores": {
+        "relevancia": 9,
+        "engagement": 7,
+        "diferenciador": 7,
+        "aplicabilidad": 9
+      },
+      "angulo": "Desglosa la estrategia detrás de millones de reproducciones en Spotify para artistas independientes.",
+      "por_que": "Los artistas independientes en Latinoamérica buscan activamente cómo maximizar sus streams en plataformas clave como Spotify. Este contenido ofrece una guía práctica y aplicable para lograrlo.",
+      "status": "pending",
+      "discovered_at": "2026-12-11T09:26:27.626Z",
       "published_at": null,
       "post_id": null,
       "audience_type": "artista"

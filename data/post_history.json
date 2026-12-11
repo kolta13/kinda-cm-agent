@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T06:17:19.230Z",
+  "updated_at": "2026-12-11T09:27:24.613Z",
   "posts": [
     {
       "platform": "instagram",
@@ -5098,6 +5098,68 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-08/slide-04.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-08/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-08/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-11T09:27:24.613Z",
+      "week": "2026-12-11",
+      "tema": "Cómo Conseguir Clientes Sin Ser Conocido",
+      "topic_tag": "general",
+      "audience_type": "profesional",
+      "formato": "ERROR Y CONSECUENCIA",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "ekyqht",
+      "winner_score": 9,
+      "post_id": "18078984575756792",
+      "caption": "Intentar conseguir clientes sin un portafolio claro o sin conectar con la industria es como disparar a ciegas. 👇\n\n#MusicaLatina #ProductorMusical #NetworkingMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#ProductorMusical",
+        "#NetworkingMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "3 errores que te impiden conseguir clientes hoy",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 1",
+          "titulo": "No mostrar tu trabajo",
+          "body": "Tu portafolio es tu carta de presentación. Sin él, los artistas no saben qué puedes hacer ni tu estilo. Enseña tus mejores mezclas y producciones."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 2",
+          "titulo": "Subestimar el networking",
+          "body": "Conectar con otros profesionales abre puertas. Participa en eventos, foros o comunidades online. Una recomendación vale oro y no cuesta nada."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 3",
+          "titulo": "Tarifas genéricas",
+          "body": "Una mezcla profesional en LATAM va de USD 80 a 250 por canción. Define tu precio según tu experiencia y el proyecto, no copies precios al azar."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Guarda este post para consultarlo cuando lo necesites",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-11/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-11/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-11/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-11/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-11/slide-05.jpg"
       ],
       "metrics": null
     }
