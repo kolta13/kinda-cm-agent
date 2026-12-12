@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T09:27:24.604Z",
+  "updated_at": "2026-12-12T09:56:13.865Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -15704,11 +15704,13 @@
       },
       "angulo": "Análisis de conveniencia de DistroKid para artistas independientes, detallando sus servicios y modelo de suscripción.",
       "por_que": "DistroKid es una de las distribuidoras más populares. Una guía detallada sobre sus pros y contras ayuda a los artistas a tomar una decisión informada sobre su distribución.",
-      "status": "pending",
+      "status": "skipped",
       "discovered_at": "2026-10-11T22:27:07.491Z",
       "published_at": null,
       "post_id": null,
-      "audience_type": "artista"
+      "audience_type": "artista",
+      "skipped_at": "2026-12-12T09:56:13.865Z",
+      "skipped_reason": "Carrusel menciona una sola distribuidora (\"distrokid\") sin presentarla como parte de una lista de opciones — se lee como promoción de esa marca."
     },
     {
       "id": "jltoua",
