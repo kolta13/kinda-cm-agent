@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T09:56:13.865Z",
+  "updated_at": "2026-12-13T07:46:36.845Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -20544,10 +20544,10 @@
       },
       "angulo": "Exploración de diversas vías para la monetización musical, incluyendo producción, shows, catálogos y regalías.",
       "por_que": "Cubre de manera integral las diferentes formas en que un artista latinoamericano puede generar ingresos con su música.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-10-18T21:03:32.928Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-13T07:46:36.845Z",
+      "post_id": "18126002101987409",
       "audience_type": "artista"
     },
     {

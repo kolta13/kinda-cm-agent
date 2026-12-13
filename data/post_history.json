@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T09:27:24.613Z",
+  "updated_at": "2026-12-13T07:46:36.850Z",
   "posts": [
     {
       "platform": "instagram",
@@ -5160,6 +5160,75 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-11/slide-03.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-11/slide-04.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-11/slide-05.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-13T07:46:36.850Z",
+      "week": "2026-12-13",
+      "tema": "Cómo Ganar Dinero con tu Música: Soluciones y Estrategias",
+      "topic_tag": "monetizacion",
+      "audience_type": "artista",
+      "formato": "ANTES Y DESPUÉS",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "3cv5zq",
+      "winner_score": 9.5,
+      "post_id": "18126002101987409",
+      "caption": "Las regalías y los royalties suenan a teoría lejana, pero son la base de una carrera sostenible. Aquí te mostramos caminos concretos 👇\n\n#MusicaLatina #MonetizacionMusical #ProduccionMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#MonetizacionMusical",
+        "#ProduccionMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Vías REALES para monetizar tu música hoy",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Producción y Licencias",
+          "body": "Muchos venden su máster de golpe. Licenciar mantiene tu obra a tu nombre, generando ingresos recurrentes sin ceder control total del uso."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Shows y Eventos",
+          "body": "Un show en vivo bien curado puede facturar desde USD 100 hasta más de USD 1000 por noche, dependiendo del público y el caché."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Catálogos y Regalías",
+          "body": "Tener un catálogo sólido te abre puertas a licencias para cine, TV o publicidad. Las regalías se generan con cada reproducción y uso oficial."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Merchandising y Fans",
+          "body": "Vender tu música es solo una parte. El merchandising (vinilos, camisetas, arte) y la conexión directa con tu audiencia fidelizada son claves."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Construye tu carrera, nota a nota",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-13/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-13/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-13/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-13/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-13/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-13/slide-06.jpg"
       ],
       "metrics": null
     }
