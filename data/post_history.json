@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T07:46:36.850Z",
+  "updated_at": "2026-12-14T08:19:28.779Z",
   "posts": [
     {
       "platform": "instagram",
@@ -5229,6 +5229,144 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-13/slide-04.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-13/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-13/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-14T08:19:22.520Z",
+      "week": "2026-12-14",
+      "tema": "Consejos para Artistas Emergentes en Spotify",
+      "topic_tag": "distribucion",
+      "audience_type": "artista",
+      "formato": "CHECKLIST DE VERIFICACIÓN",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "rgh0h4",
+      "winner_score": 9,
+      "post_id": "18023898716967285",
+      "caption": "Spotify es tu principal escaparate. Asegúrate de que tu música y tu perfil digan lo que quieres comunicar. 👇\n\n#MusicaLatina #SpotifyParaArtistas #DistribucionMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#SpotifyParaArtistas",
+        "#DistribucionMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Optimiza tu perfil y tus lanzamientos en Spotify",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Completa tu perfil de artista",
+          "body": "Asegúrate de tener tu biografía actualizada, fotos de alta calidad y enlaces a tus redes. Spotify valora la información completa del perfil."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Envía tu música a playlists editoriales",
+          "body": "Usa la pestaña 'Pitch' en Spotify for Artists al menos 7 días antes del lanzamiento. Enfócate en la historia y el género de tu tema."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Entiende tus estadísticas",
+          "body": "Revisa tus oyentes mensuales, fuentes de streams y datos demográficos. Esto te indica qué funciona y dónde enfocar tus esfuerzos de marketing."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Promociona fuera de Spotify",
+          "body": "El tráfico externo a Spotify desde redes sociales (como TikTok o Instagram) es una señal positiva para el algoritmo. Comparte tus enlaces directos."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Asegura tu presencia en la plataforma clave",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-14/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-14/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-14/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-14/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-14/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-14/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-14T08:19:28.779Z",
+      "week": "2026-12-14",
+      "tema": "Consejos para Artistas Emergentes en Spotify",
+      "topic_tag": "distribucion",
+      "audience_type": "artista",
+      "formato": "CHECKLIST DE VERIFICACIÓN",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "rgh0h4",
+      "winner_score": 9,
+      "post_id": "p_inbox_url~v2.7719070917384603666",
+      "caption": "Spotify es tu principal escaparate. Asegúrate de que tu música y tu perfil digan lo que quieres comunicar. 👇\n\n#MusicaLatina #SpotifyParaArtistas #DistribucionMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#SpotifyParaArtistas",
+        "#DistribucionMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Optimiza tu perfil y tus lanzamientos en Spotify",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Completa tu perfil de artista",
+          "body": "Asegúrate de tener tu biografía actualizada, fotos de alta calidad y enlaces a tus redes. Spotify valora la información completa del perfil."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Envía tu música a playlists editoriales",
+          "body": "Usa la pestaña 'Pitch' en Spotify for Artists al menos 7 días antes del lanzamiento. Enfócate en la historia y el género de tu tema."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Entiende tus estadísticas",
+          "body": "Revisa tus oyentes mensuales, fuentes de streams y datos demográficos. Esto te indica qué funciona y dónde enfocar tus esfuerzos de marketing."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Promociona fuera de Spotify",
+          "body": "El tráfico externo a Spotify desde redes sociales (como TikTok o Instagram) es una señal positiva para el algoritmo. Comparte tus enlaces directos."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Asegura tu presencia en la plataforma clave",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-14/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-14/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-14/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-14/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-14/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-14/slide-06.jpg"
       ],
       "metrics": null
     }

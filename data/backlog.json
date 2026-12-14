@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T07:46:36.845Z",
+  "updated_at": "2026-12-14T08:19:22.512Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -12358,10 +12358,10 @@
       },
       "angulo": "Ofrece consejos prácticos para que los artistas emergentes mejoren su presencia y rendimiento en Spotify.",
       "por_que": "Spotify es la principal plataforma de streaming. Consejos específicos para artistas emergentes en esta plataforma son de altísimo valor y aplicabilidad.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-10-11T22:27:07.441Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-14T08:19:22.512Z",
+      "post_id": "18023898716967285",
       "audience_type": "artista"
     },
     {
@@ -22678,6 +22678,32 @@
       "por_que": "Los artistas independientes en Latinoamérica buscan activamente cómo maximizar sus streams en plataformas clave como Spotify. Este contenido ofrece una guía práctica y aplicable para lograrlo.",
       "status": "pending",
       "discovered_at": "2026-12-11T09:26:27.626Z",
+      "published_at": null,
+      "post_id": null,
+      "audience_type": "artista"
+    },
+    {
+      "id": "nzctgb",
+      "title": "No puedo vivir sin ti - Sello de la cumbia, Octavio J.",
+      "description": "",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=95w3I7WheQw",
+      "artist_name": null,
+      "artist_photo_url": null,
+      "artist_photo_credit": null,
+      "topic_tag": "networking",
+      "is_promotional": false,
+      "score_total": 7.5,
+      "scores": {
+        "relevancia": 8,
+        "engagement": 7,
+        "diferenciador": 7,
+        "aplicabilidad": 8
+      },
+      "angulo": "Análisis del éxito de 'No puedo vivir sin ti' y el rol del sello Octavio J. en la cumbia chilena.",
+      "por_que": "Este contenido es relevante para artistas chilenos que buscan entender cómo sellos locales impulsan géneros específicos, ofreciendo un caso de estudio aplicable a sus propias estrategias de lanzamiento y difusión.",
+      "status": "pending",
+      "discovered_at": "2026-12-14T08:18:06.732Z",
       "published_at": null,
       "post_id": null,
       "audience_type": "artista"
