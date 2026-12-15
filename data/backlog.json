@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:19:22.512Z",
+  "updated_at": "2026-12-15T14:28:07.496Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -684,10 +684,10 @@
       },
       "angulo": "Declara obsoleta la práctica de enviar demos sin un proceso estructurado, presentando una nueva forma de conectar.",
       "por_que": "Se dirige a una práctica ineficiente y a menudo infructuosa de los artistas, ofreciendo una solución moderna para la presentación de su trabajo.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-08-17T04:42:26.463Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-15T14:28:07.496Z",
+      "post_id": "18133092823873385",
       "audience_type": "artista",
       "is_promotional": true
     },

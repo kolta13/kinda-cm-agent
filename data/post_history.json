@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:19:28.779Z",
+  "updated_at": "2026-12-15T14:28:19.561Z",
   "posts": [
     {
       "platform": "instagram",
@@ -5367,6 +5367,144 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-14/slide-04.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-14/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-14/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-15T14:28:07.502Z",
+      "week": "2026-12-15",
+      "tema": "Mandar demos a ciegas dejó de funcionar hoy",
+      "topic_tag": "networking",
+      "audience_type": "artista",
+      "formato": "PASO A PASO",
+      "cta_mode": "directo",
+      "origen_idea": "manual",
+      "backlog_id": "fxstk1",
+      "winner_score": 9,
+      "post_id": "18133092823873385",
+      "caption": "Mandar demos a ciegas ya no es la vía. 👇\n\n#MusicaLatina #ProduccionMusical #NetworkingMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#ProduccionMusical",
+        "#NetworkingMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Enviar demos a ciegas no funciona más: así conectas de verdad",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "El envío a ciegas se saturó",
+          "body": "Hoy, sellos y managers reciben cientos de demos sin filtro. Tu propuesta se pierde. La conexión real requiere un paso previo."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Investiga y segmenta tu contacto",
+          "body": "Identifica quién escucha activamente tu género. Busca sellos o managers que manejen artistas similares a tu propuesta actual."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Crea un perfil profesional",
+          "body": "Tu portafolio debe mostrar tu propuesta artística, no solo canciones sueltas. Incluye biografías, fotos y enlaces a tu música."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Ofrece valor antes de pedir",
+          "body": "Comparte tus métricas de oyentes activos, tu plan de lanzamiento o cómo generas comunidad. Demuestra tu potencial de crecimiento."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Sube tu proyecto en kindaclub.com y conecta",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-15/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-15/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-15/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-15/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-15/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-15/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-15T14:28:19.561Z",
+      "week": "2026-12-15",
+      "tema": "Mandar demos a ciegas dejó de funcionar hoy",
+      "topic_tag": "networking",
+      "audience_type": "artista",
+      "formato": "PASO A PASO",
+      "cta_mode": "directo",
+      "origen_idea": "manual",
+      "backlog_id": "fxstk1",
+      "winner_score": 9,
+      "post_id": "p_inbox_url~v2.7719537234742986804",
+      "caption": "Mandar demos a ciegas ya no es la vía. 👇\n\n#MusicaLatina #ProduccionMusical #NetworkingMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#ProduccionMusical",
+        "#NetworkingMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Enviar demos a ciegas no funciona más: así conectas de verdad",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "El envío a ciegas se saturó",
+          "body": "Hoy, sellos y managers reciben cientos de demos sin filtro. Tu propuesta se pierde. La conexión real requiere un paso previo."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Investiga y segmenta tu contacto",
+          "body": "Identifica quién escucha activamente tu género. Busca sellos o managers que manejen artistas similares a tu propuesta actual."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Crea un perfil profesional",
+          "body": "Tu portafolio debe mostrar tu propuesta artística, no solo canciones sueltas. Incluye biografías, fotos y enlaces a tu música."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Ofrece valor antes de pedir",
+          "body": "Comparte tus métricas de oyentes activos, tu plan de lanzamiento o cómo generas comunidad. Demuestra tu potencial de crecimiento."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Sube tu proyecto en kindaclub.com y conecta",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-15/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-15/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-15/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-15/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-15/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-15/slide-06.jpg"
       ],
       "metrics": null
     }
