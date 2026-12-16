@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T14:28:19.561Z",
+  "updated_at": "2026-12-16T08:51:46.510Z",
   "posts": [
     {
       "platform": "instagram",
@@ -5505,6 +5505,130 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-15/slide-04.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-15/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-15/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-16T08:51:40.376Z",
+      "week": "2026-12-16",
+      "tema": "Así se realiza un video musical con bajo presupuesto",
+      "topic_tag": "marketing",
+      "audience_type": "artista",
+      "formato": "MITO VS REALIDAD",
+      "cta_mode": "blando",
+      "origen_idea": "google",
+      "backlog_id": "va8r3e",
+      "winner_score": 9,
+      "post_id": "18103091780403953",
+      "caption": "Los videoclips no tienen que costar una fortuna. Aquí te mostramos cómo la creatividad puede superar el presupuesto. 👇\n\n#MusicaLatina #ProduccionMusical #Videoclips #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#ProduccionMusical",
+        "#Videoclips",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Videoclips creativos con bajo presupuesto: el método",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Se necesita equipo grande",
+          "body": "Falso. Arod La Corriente usa su móvil y un par de luces básicas. El enfoque está en la idea, no en la cantidad de personas."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "El presupuesto limita la calidad",
+          "body": "No si la creatividad es el motor. Un plan de rodaje detallado y props inteligentes pueden suplir la falta de inversión. Menos es más."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "La postproducción es cara",
+          "body": "Software de edición gratuito y tutoriales online democratizan el acceso. El tiempo de edición dedicado es la inversión real, no el programa."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Guarda este post para tu próximo video",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-16/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-16/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-16/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-16/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-16/slide-05.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-16T08:51:46.510Z",
+      "week": "2026-12-16",
+      "tema": "Así se realiza un video musical con bajo presupuesto",
+      "topic_tag": "marketing",
+      "audience_type": "artista",
+      "formato": "MITO VS REALIDAD",
+      "cta_mode": "blando",
+      "origen_idea": "google",
+      "backlog_id": "va8r3e",
+      "winner_score": 9,
+      "post_id": "p_inbox_url~v2.7719821615139375122",
+      "caption": "Los videoclips no tienen que costar una fortuna. Aquí te mostramos cómo la creatividad puede superar el presupuesto. 👇\n\n#MusicaLatina #ProduccionMusical #Videoclips #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#ProduccionMusical",
+        "#Videoclips",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Videoclips creativos con bajo presupuesto: el método",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Se necesita equipo grande",
+          "body": "Falso. Arod La Corriente usa su móvil y un par de luces básicas. El enfoque está en la idea, no en la cantidad de personas."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "El presupuesto limita la calidad",
+          "body": "No si la creatividad es el motor. Un plan de rodaje detallado y props inteligentes pueden suplir la falta de inversión. Menos es más."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "La postproducción es cara",
+          "body": "Software de edición gratuito y tutoriales online democratizan el acceso. El tiempo de edición dedicado es la inversión real, no el programa."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Guarda este post para tu próximo video",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-16/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-16/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-16/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-16/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-16/slide-05.jpg"
       ],
       "metrics": null
     }

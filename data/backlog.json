@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T14:28:07.496Z",
+  "updated_at": "2026-12-16T08:51:40.365Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -2553,10 +2553,10 @@
       },
       "angulo": "Estudio de caso de un artista que crea videoclips exitosos con bajo presupuesto, mostrando el proceso.",
       "por_que": "Los estudios de caso son muy efectivos para mostrar la aplicabilidad de las estrategias. Ver cómo otro artista lo logra con pocos recursos es motivador e instructivo.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-08-21T22:18:45.710Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-16T08:51:40.365Z",
+      "post_id": "18103091780403953",
       "audience_type": "artista",
       "is_promotional": false
     },
@@ -22707,6 +22707,26 @@
       "published_at": null,
       "post_id": null,
       "audience_type": "artista"
+    },
+    {
+      "id": "elql6r",
+      "title": "How to Grow Your Spotify WITHOUT Releasing More Songs",
+      "description": "30 Viral Video Strategies in This Book Helped Me Get Millions of Views (and Labels Hate It) ...",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=3CdckXYNbUQ",
+      "artist_name": null,
+      "artist_photo_url": null,
+      "artist_photo_credit": null,
+      "topic_tag": "distribucion",
+      "is_promotional": false,
+      "score_total": null,
+      "scores": null,
+      "angulo": null,
+      "por_que": null,
+      "status": "pending",
+      "discovered_at": "2026-12-16T08:50:29.013Z",
+      "published_at": null,
+      "post_id": null
     }
   ]
 }
