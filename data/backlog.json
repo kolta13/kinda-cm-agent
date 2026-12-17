@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:37:45.486Z",
+  "updated_at": "2026-12-17T22:31:10.770Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -2698,7 +2698,9 @@
       "published_at": null,
       "post_id": null,
       "audience_type": "artista",
-      "is_promotional": false
+      "is_promotional": false,
+      "supervisor_strikes": 1,
+      "last_supervisor_rejection": "[Regla 7] El título 'Confiar en IA para lanzamientos' suena a mala práctica o mito, pero la portada no anunció que el post trataría sobre errores o mitos. | [Regla 7] El título 'Ignorar la transparencia en el pitch' suena a mala práctica o mito, pero la portada no anunció que el post trataría sobre errores o mitos."
     },
     {
       "id": "bhr5vu",
