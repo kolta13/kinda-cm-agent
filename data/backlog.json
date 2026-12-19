@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:28:12.977Z",
+  "updated_at": "2026-12-19T21:43:40.854Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -20624,10 +20624,10 @@
       },
       "angulo": "Presentación de tres métodos claros y aplicables para que artistas independientes comiencen a generar ingresos con su música.",
       "por_que": "Ofrece soluciones concretas y directas para el principal desafío de muchos artistas: la monetización de su trabajo.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-10-18T21:03:32.928Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-19T21:43:40.854Z",
+      "post_id": "17915560905304616",
       "audience_type": "artista"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:51:46.510Z",
+  "updated_at": "2026-12-19T21:43:47.849Z",
   "posts": [
     {
       "platform": "instagram",
@@ -5629,6 +5629,130 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-16/slide-03.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-16/slide-04.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-16/slide-05.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-19T21:43:40.861Z",
+      "week": "2026-12-19",
+      "tema": "3 formas de ganar dinero con tu música como artista independiente",
+      "topic_tag": "monetizacion",
+      "audience_type": "artista",
+      "formato": "ANTES Y DESPUÉS",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "ffypgp",
+      "winner_score": 9.5,
+      "post_id": "17915560905304616",
+      "caption": "Monetizar tu música va más allá de los streams. Aquí tienes 3 vías directas 👇\n\n#MusicaLatina #ProduccionMusical #MarketingMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#ProduccionMusical",
+        "#MarketingMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Tres formas reales de monetizar tu música hoy mismo",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Venta de Merchandising directo",
+          "body": "Camisetas, vinilos o ediciones especiales. El margen es directo para ti, sin intermediarios. Controlas el stock y la producción."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Licencias para uso comercial",
+          "body": "Permitir el uso de tus temas en anuncios o series genera ingresos pasivos. No pierdes la propiedad, solo otorgas un permiso temporal."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Servicios de producción musical",
+          "body": "Si tienes habilidades de producción o mezcla, ofrécelas a otros artistas. Un servicio concreto que monetiza tu talento técnico."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Guarda este post para consultarlo cuando lo necesites",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-19/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-19/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-19/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-19/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-19/slide-05.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-19T21:43:47.849Z",
+      "week": "2026-12-19",
+      "tema": "3 formas de ganar dinero con tu música como artista independiente",
+      "topic_tag": "monetizacion",
+      "audience_type": "artista",
+      "formato": "ANTES Y DESPUÉS",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "ffypgp",
+      "winner_score": 9.5,
+      "post_id": "p_inbox_url~v2.7721133684769900564",
+      "caption": "Monetizar tu música va más allá de los streams. Aquí tienes 3 vías directas 👇\n\n#MusicaLatina #ProduccionMusical #MarketingMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#ProduccionMusical",
+        "#MarketingMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Tres formas reales de monetizar tu música hoy mismo",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Venta de Merchandising directo",
+          "body": "Camisetas, vinilos o ediciones especiales. El margen es directo para ti, sin intermediarios. Controlas el stock y la producción."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Licencias para uso comercial",
+          "body": "Permitir el uso de tus temas en anuncios o series genera ingresos pasivos. No pierdes la propiedad, solo otorgas un permiso temporal."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Servicios de producción musical",
+          "body": "Si tienes habilidades de producción o mezcla, ofrécelas a otros artistas. Un servicio concreto que monetiza tu talento técnico."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Guarda este post para consultarlo cuando lo necesites",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-19/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-19/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-19/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-19/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-19/slide-05.jpg"
       ],
       "metrics": null
     }
