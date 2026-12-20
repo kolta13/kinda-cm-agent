@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:43:47.849Z",
+  "updated_at": "2026-12-20T21:57:52.218Z",
   "posts": [
     {
       "platform": "instagram",
@@ -5753,6 +5753,144 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-19/slide-03.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-19/slide-04.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-19/slide-05.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-20T21:57:44.998Z",
+      "week": "2026-12-20",
+      "tema": "Productor musical para artistas emergentes - cómo encontrar.",
+      "topic_tag": "video_viral",
+      "audience_type": "profesional",
+      "formato": "CHECKLIST DE VERIFICACIÓN",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "eme3ov",
+      "winner_score": 8.5,
+      "post_id": "18194273731410031",
+      "caption": "Encontrar a los artistas correctos es clave para crecer como productor. 👇\n\n#MusicaLatina #ProductorMusical #ColaboracionMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#ProductorMusical",
+        "#ColaboracionMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Encuentra tu próximo artista emergente y colabora",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Define tu nicho y sonido",
+          "body": "No intentes abarcar todo. Especialízate en un género o estilo. Los artistas buscan productores que entiendan su visión y aporten un sonido distintivo."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Prepara tu portafolio",
+          "body": "Ten a mano ejemplos de trabajos previos. Muestra tu versatilidad y calidad técnica. Un buen portafolio habla por sí solo y atrae a los artistas adecuados."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Usa Kinda Club para conectar",
+          "body": "Crea un perfil profesional. Los artistas buscan activamente productores en nuestro catálogo. Contacta directamente a quienes se ajusten a tu perfil y tarifas."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Establece tarifas claras",
+          "body": "Una mezcla profesional en LATAM puede ir de USD 80 a 250 por canción. Comunica tus precios por proyecto o sesión para evitar malentendidos."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Construye tu red de colaboradores",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-20/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-20/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-20/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-20/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-20/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-20/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-20T21:57:52.218Z",
+      "week": "2026-12-20",
+      "tema": "Productor musical para artistas emergentes - cómo encontrar.",
+      "topic_tag": "video_viral",
+      "audience_type": "profesional",
+      "formato": "CHECKLIST DE VERIFICACIÓN",
+      "cta_mode": "blando",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "eme3ov",
+      "winner_score": 8.5,
+      "post_id": "p_inbox_url~v2.7721508226340112392",
+      "caption": "Encontrar a los artistas correctos es clave para crecer como productor. 👇\n\n#MusicaLatina #ProductorMusical #ColaboracionMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#ProductorMusical",
+        "#ColaboracionMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Encuentra tu próximo artista emergente y colabora",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Define tu nicho y sonido",
+          "body": "No intentes abarcar todo. Especialízate en un género o estilo. Los artistas buscan productores que entiendan su visión y aporten un sonido distintivo."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Prepara tu portafolio",
+          "body": "Ten a mano ejemplos de trabajos previos. Muestra tu versatilidad y calidad técnica. Un buen portafolio habla por sí solo y atrae a los artistas adecuados."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Usa Kinda Club para conectar",
+          "body": "Crea un perfil profesional. Los artistas buscan activamente productores en nuestro catálogo. Contacta directamente a quienes se ajusten a tu perfil y tarifas."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Establece tarifas claras",
+          "body": "Una mezcla profesional en LATAM puede ir de USD 80 a 250 por canción. Comunica tus precios por proyecto o sesión para evitar malentendidos."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Construye tu red de colaboradores",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-20/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-20/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-20/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-20/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-20/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-20/slide-06.jpg"
       ],
       "metrics": null
     }

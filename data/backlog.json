@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:43:40.854Z",
+  "updated_at": "2026-12-20T21:57:44.989Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -15158,10 +15158,10 @@
       },
       "angulo": "Guía para productores musicales sobre cómo conectar y colaborar con artistas emergentes.",
       "por_que": "Aborda la necesidad de los productores de encontrar clientes y la necesidad de los artistas emergentes de encontrar colaboradores, creando un puente entre ambos segmentos.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-10-11T22:27:07.489Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-20T21:57:44.989Z",
+      "post_id": "18194273731410031",
       "audience_type": "profesional"
     },
     {
