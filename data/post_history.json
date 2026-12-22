@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:02:37.592Z",
+  "updated_at": "2026-12-22T23:35:38.224Z",
   "posts": [
     {
       "platform": "instagram",
@@ -6019,6 +6019,144 @@
           "tipo": "cta",
           "etiqueta": null,
           "titulo": "Construye tu carrera, lanzamiento a lanzamiento",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-22T23:35:31.844Z",
+      "week": "2026-12-22",
+      "tema": "Spotify elimina IA de sus algoritmos: lo que cambia en 2026",
+      "topic_tag": "noticias",
+      "audience_type": "artista",
+      "formato": "MITO VS REALIDAD",
+      "cta_mode": "blando",
+      "origen_idea": "noticia",
+      "backlog_id": "o874ip",
+      "winner_score": 9,
+      "post_id": "17959537293036172",
+      "caption": "Spotify dice adiós a la música IA en sus algoritmos principales para 2026. ¿Qué significa esto para ti? 👇\n\n#Musicos #Spotify #InteligenciaArtificial #KindaClub",
+      "hashtags": [
+        "#Musicos",
+        "#Spotify",
+        "#InteligenciaArtificial",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Spotify: ¿Adiós a la IA en tus algoritmos?",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "La IA era una amenaza real",
+          "body": "La música generada por IA no siempre se etiquetaba, diluyendo la credibilidad de artistas reales en playlists editoriales y algorítmicas."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Los algoritmos no distinguían",
+          "body": "Spotify ahora usa filtros más estrictos para identificar y excluir contenido sintético, priorizando así las obras creadas por humanos en la recomendación."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Afecta solo a los creadores de IA",
+          "body": "La decisión impacta a artistas que usan IA en su proceso. Si tu trabajo tiene elementos sintéticos, revisa las políticas de etiquetado de Spotify."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "El cambio es inmediato",
+          "body": "La exclusión total de la IA de los algoritmos de recomendación y playlists se implementará por completo en 2026, dando tiempo a ajustes."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Mantente atento a los cambios en Spotify",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-22T23:35:38.224Z",
+      "week": "2026-12-22",
+      "tema": "Spotify elimina IA de sus algoritmos: lo que cambia en 2026",
+      "topic_tag": "noticias",
+      "audience_type": "artista",
+      "formato": "MITO VS REALIDAD",
+      "cta_mode": "blando",
+      "origen_idea": "noticia",
+      "backlog_id": "o874ip",
+      "winner_score": 9,
+      "post_id": "p_inbox_url~v2.7722275796450134023",
+      "caption": "Spotify dice adiós a la música IA en sus algoritmos principales para 2026. ¿Qué significa esto para ti? 👇\n\n#Musicos #Spotify #InteligenciaArtificial #KindaClub",
+      "hashtags": [
+        "#Musicos",
+        "#Spotify",
+        "#InteligenciaArtificial",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Spotify: ¿Adiós a la IA en tus algoritmos?",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "La IA era una amenaza real",
+          "body": "La música generada por IA no siempre se etiquetaba, diluyendo la credibilidad de artistas reales en playlists editoriales y algorítmicas."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Los algoritmos no distinguían",
+          "body": "Spotify ahora usa filtros más estrictos para identificar y excluir contenido sintético, priorizando así las obras creadas por humanos en la recomendación."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Afecta solo a los creadores de IA",
+          "body": "La decisión impacta a artistas que usan IA en su proceso. Si tu trabajo tiene elementos sintéticos, revisa las políticas de etiquetado de Spotify."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "El cambio es inmediato",
+          "body": "La exclusión total de la IA de los algoritmos de recomendación y playlists se implementará por completo en 2026, dando tiempo a ajustes."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Mantente atento a los cambios en Spotify",
           "body": null
         }
       ],

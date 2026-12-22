@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:02:31.384Z",
+  "updated_at": "2026-12-22T23:35:31.838Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -2629,7 +2629,9 @@
       "published_at": null,
       "post_id": null,
       "audience_type": "artista",
-      "is_promotional": false
+      "is_promotional": false,
+      "supervisor_strikes": 1,
+      "last_supervisor_rejection": "[Regla 7] El título 'La producción casera es suficiente' sugiere que una mala práctica es aceptable, cuando el body contradice esto al hablar de la inversión necesaria para una mezcla profesional. | [Regla 7] El título 'Lanzar singles sueltos sin plan' describe una mala práctica, lo cual viola la regla ya que la portada no anunció que el post trataría sobre errores o mitos. | [Regla 7] El título 'La identidad visual no importa' presenta una afirmación falsa y una mala práctica, violando la regla ya que la portada no anunció que el post trataría sobre errores o mitos."
     },
     {
       "id": "7756ng",
@@ -2693,10 +2695,10 @@
       },
       "angulo": "Explicación de las implicaciones de la decisión de Spotify de excluir la música generada por IA de sus algoritmos.",
       "por_que": "Similar al punto 16, este contenido aborda las repercusiones de la IA en la industria musical desde la perspectiva de una plataforma dominante, afectando directamente a los artistas.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-08-21T22:18:45.710Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-22T23:35:31.838Z",
+      "post_id": "17959537293036172",
       "audience_type": "artista",
       "is_promotional": false,
       "supervisor_strikes": 1,
