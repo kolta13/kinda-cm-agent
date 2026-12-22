@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:57:44.989Z",
+  "updated_at": "2026-12-22T01:02:31.384Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -5986,10 +5986,10 @@
       },
       "angulo": "Estrategias proactivas y de construcción de carrera que un artista debe implementar antes de un posible éxito viral, enfocándose en la sostenibilidad a largo plazo.",
       "por_que": "Cambia el enfoque de la viralidad pasiva a la construcción activa de una carrera. Es un ángulo diferenciador que resalta la importancia de la planificación y la estrategia.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-09-04T23:14:32.930Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-22T01:02:31.384Z",
+      "post_id": "18052131920830092",
       "audience_type": "artista",
       "supervisor_strikes": 1,
       "last_supervisor_rejection": "[Regla 7] La portada promete 'preparar tu carrera para el éxito', pero los títulos de los slides 2, 3 y 5 ('Publicar no es construir', 'No tener un equipo', 'No construir comunidad') suenan a errores o malas prácticas, y la portada no anunció explícitamente que el post trataría sobre errores o mitos."

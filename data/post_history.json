@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:57:52.218Z",
+  "updated_at": "2026-12-22T01:02:37.592Z",
   "posts": [
     {
       "platform": "instagram",
@@ -5891,6 +5891,144 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-20/slide-04.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-20/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-20/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-22T01:02:31.391Z",
+      "week": "2026-12-22",
+      "tema": "Haz esto ANTES de que tu canción sea viral",
+      "topic_tag": "distribucion",
+      "audience_type": "artista",
+      "formato": "MITO VS REALIDAD",
+      "cta_mode": "blando",
+      "origen_idea": "youtube_viral",
+      "backlog_id": "ytpyy9",
+      "winner_score": 9.25,
+      "post_id": "18052131920830092",
+      "caption": "Publicar canciones no es lo mismo que construir una carrera. Cada lanzamiento debería dejar algo al siguiente: más audiencia, más comunidad, mejores conexiones. 👇\n\n#MusicaLatina #ProduccionMusical #MarketingMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#ProduccionMusical",
+        "#MarketingMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Construye tu carrera, no solo esperes viralizar",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Viralidad es construir audiencia",
+          "body": "Esperar un pico viral sin antes tener una comunidad activa es un error. Cada lanzamiento debe sumar oyentes que se queden, no solo un destello efímero."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "El equipo llega después del éxito",
+          "body": "Un manager o un buen ingeniero de mezcla no aparecen mágicamente. Busca y contacta profesionales con antelación en catálogos como Kinda Club, incluso antes de lanzar."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Solo importa la canción",
+          "body": "La canción es clave, pero la estrategia de lanzamiento importa. Prepara material gráfico, define tu narrativa y planifica la promoción antes de subirla a tu distribuidora."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "El feedback es para después de lanzar",
+          "body": "Compartir demos con colegas de confianza o productores antes de masterizar te da perspectivas valiosas. Identifica puntos ciegos y mejora la mezcla antes de que sea tarde."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Construye tu carrera, lanzamiento a lanzamiento",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-22T01:02:37.592Z",
+      "week": "2026-12-22",
+      "tema": "Haz esto ANTES de que tu canción sea viral",
+      "topic_tag": "distribucion",
+      "audience_type": "artista",
+      "formato": "MITO VS REALIDAD",
+      "cta_mode": "blando",
+      "origen_idea": "youtube_viral",
+      "backlog_id": "ytpyy9",
+      "winner_score": 9.25,
+      "post_id": "p_inbox_url~v2.7721927425408452628",
+      "caption": "Publicar canciones no es lo mismo que construir una carrera. Cada lanzamiento debería dejar algo al siguiente: más audiencia, más comunidad, mejores conexiones. 👇\n\n#MusicaLatina #ProduccionMusical #MarketingMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#ProduccionMusical",
+        "#MarketingMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Construye tu carrera, no solo esperes viralizar",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Viralidad es construir audiencia",
+          "body": "Esperar un pico viral sin antes tener una comunidad activa es un error. Cada lanzamiento debe sumar oyentes que se queden, no solo un destello efímero."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "El equipo llega después del éxito",
+          "body": "Un manager o un buen ingeniero de mezcla no aparecen mágicamente. Busca y contacta profesionales con antelación en catálogos como Kinda Club, incluso antes de lanzar."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Solo importa la canción",
+          "body": "La canción es clave, pero la estrategia de lanzamiento importa. Prepara material gráfico, define tu narrativa y planifica la promoción antes de subirla a tu distribuidora."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "El feedback es para después de lanzar",
+          "body": "Compartir demos con colegas de confianza o productores antes de masterizar te da perspectivas valiosas. Identifica puntos ciegos y mejora la mezcla antes de que sea tarde."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Construye tu carrera, lanzamiento a lanzamiento",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-06.jpg"
       ],
       "metrics": null
     }
