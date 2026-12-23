@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:35:31.838Z",
+  "updated_at": "2026-12-23T23:32:15.895Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -2624,14 +2624,16 @@
       },
       "angulo": "Top 10 de prioridades para artistas emergentes, enfocado en lo esencial para el crecimiento.",
       "por_que": "Ofrece una hoja de ruta clara y priorizada, abordando la necesidad de los artistas de saber dónde enfocar sus esfuerzos y recursos limitados.",
-      "status": "pending",
+      "status": "skipped",
       "discovered_at": "2026-08-21T22:18:45.710Z",
       "published_at": null,
       "post_id": null,
       "audience_type": "artista",
       "is_promotional": false,
-      "supervisor_strikes": 1,
-      "last_supervisor_rejection": "[Regla 7] El título 'La producción casera es suficiente' sugiere que una mala práctica es aceptable, cuando el body contradice esto al hablar de la inversión necesaria para una mezcla profesional. | [Regla 7] El título 'Lanzar singles sueltos sin plan' describe una mala práctica, lo cual viola la regla ya que la portada no anunció que el post trataría sobre errores o mitos. | [Regla 7] El título 'La identidad visual no importa' presenta una afirmación falsa y una mala práctica, violando la regla ya que la portada no anunció que el post trataría sobre errores o mitos."
+      "supervisor_strikes": 2,
+      "last_supervisor_rejection": "[Regla 7] El título 'Ignorar el master y el WAV' suena a una mala práctica que el lector necesita descubrir que está mal, y la portada no anunció que el post trata de errores o mitos. | [Regla 7] El título 'No tener un pitch listo' suena a una mala práctica que el lector necesita descubrir que está mal, y la portada no anunció que el post trata de errores o mitos. | [Regla 7] El título 'Subestimar la mezcla profesional' suena a una mala práctica que el lector necesita descubrir que está mal, y la portada no anunció que el post trata de errores o mitos. | [Regla 7] El título 'Falta de identidad sonora' suena a una mala práctica que el lector necesita descubrir que está mal, y la portada no anunció que el post trata de errores o mitos. | [Regla 7] El título 'Contratos sin cláusulas claras' suena a una mala práctica que el lector necesita descubrir que está mal, y la portada no anunció que el post trata de errores o mitos. | [Regla 7] El título 'No planificar el release' suena a una mala práctica que el lector necesita descubrir que está mal, y la portada no anunció que el post trata de errores o mitos. | [Regla 7] El título 'Desconocer el valor del master' suena a una mala práctica que el lector necesita descubrir que está mal, y la portada no anunció que el post trata de errores o mitos. | [Regla 7] El título 'Depender solo de Spotify' suena a una mala práctica que el lector necesita descubrir que está mal, y la portada no anunció que el post trata de errores o mitos.",
+      "skipped_at": "2026-12-23T23:32:09.354Z",
+      "skipped_reason": "Supervisor rechazó en 2 días distintos: [Regla 7] El título 'Ignorar el master y el WAV' suena a una mala práctica que el lector necesita descubrir que está mal, y la portada no anunció que el post trata de errores o mitos. | [Regla 7] El título 'No tener un pitch listo' suena a una mala práctica que el lector necesita descubrir que está mal, y la portada no anunció que el post trata de errores o mitos. | [Regla 7] El título 'Subestimar la mezcla profesional' suena a una mala práctica que el lec"
     },
     {
       "id": "7756ng",
@@ -2865,7 +2867,9 @@
       "published_at": null,
       "post_id": null,
       "audience_type": "artista",
-      "is_promotional": false
+      "is_promotional": false,
+      "supervisor_strikes": 1,
+      "last_supervisor_rejection": "[Regla 7] El título 'Música mediocre sin pulir' describe una mala práctica o un error, y la portada no anunció explícitamente que el post trata de errores o mitos. | [Regla 7] El título 'Ignorar la data de tus oyentes' describe una mala práctica o un error, y la portada no anunció explícitamente que el post trata de errores o mitos. | [Regla 7] El título 'Falta de un plan de lanzamiento' describe una mala práctica o un error, y la portada no anunció explícitamente que el post trata de errores o mitos. | [Regla 7] El título 'No buscar feedback cualificado' describe una mala práctica o un error, y la portada no anunció explícitamente que el post trata de errores o mitos. | [Regla 7] El título 'Depender solo de playlists editoriales' describe una mala práctica o un error, y la portada no anunció explícitamente que el post trata de errores o mitos."
     },
     {
       "id": "4nwfjh",
