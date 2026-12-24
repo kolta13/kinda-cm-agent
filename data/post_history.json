@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:35:38.224Z",
+  "updated_at": "2026-12-24T23:17:43.904Z",
   "posts": [
     {
       "platform": "instagram",
@@ -6167,6 +6167,130 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-04.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-22/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-24T23:17:37.888Z",
+      "week": "2026-12-24",
+      "tema": "3 formas de monetizar con música: guía práctica para artistas independientes",
+      "topic_tag": "monetizacion",
+      "audience_type": "artista",
+      "formato": "DESGLOSE DE UN NÚMERO",
+      "cta_mode": "directo",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "uthzah",
+      "winner_score": 9.5,
+      "post_id": "18133627282874153",
+      "caption": "Tres caminos probados para que tu música genere ingresos reales. 👇\n\n#MusicaLatina #MonetizacionMusical #Streaming #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#MonetizacionMusical",
+        "#Streaming",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "3 formas de ganar dinero con tu música hoy",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Monetización por streaming",
+          "body": "Gana por cada reproducción en Spotify, Apple Music o YouTube. Las regalías varían por plataforma y territorio, pero el volumen es clave."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Licencias para cine, TV y video",
+          "body": "Ofrece tus temas para uso en producciones audiovisuales. Una licencia puede generar un pago fijo o regalías recurrentes, sin ceder el máster."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Venta directa y merchandising",
+          "body": "Vende tu música (CDs, vinilos, descargas) y productos asociados (camisetas, posters) directamente a tus fans. Controlas el margen y la relación."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Busca equipo y postula tus temas en Kinda Club",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-24/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-24/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-24/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-24/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-24/slide-05.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-24T23:17:43.903Z",
+      "week": "2026-12-24",
+      "tema": "3 formas de monetizar con música: guía práctica para artistas independientes",
+      "topic_tag": "monetizacion",
+      "audience_type": "artista",
+      "formato": "DESGLOSE DE UN NÚMERO",
+      "cta_mode": "directo",
+      "origen_idea": "tiktok_viral",
+      "backlog_id": "uthzah",
+      "winner_score": 9.5,
+      "post_id": "p_inbox_url~v2.7723013309330622465",
+      "caption": "Tres caminos probados para que tu música genere ingresos reales. 👇\n\n#MusicaLatina #MonetizacionMusical #Streaming #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#MonetizacionMusical",
+        "#Streaming",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "3 formas de ganar dinero con tu música hoy",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Monetización por streaming",
+          "body": "Gana por cada reproducción en Spotify, Apple Music o YouTube. Las regalías varían por plataforma y territorio, pero el volumen es clave."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Licencias para cine, TV y video",
+          "body": "Ofrece tus temas para uso en producciones audiovisuales. Una licencia puede generar un pago fijo o regalías recurrentes, sin ceder el máster."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Venta directa y merchandising",
+          "body": "Vende tu música (CDs, vinilos, descargas) y productos asociados (camisetas, posters) directamente a tus fans. Controlas el margen y la relación."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Busca equipo y postula tus temas en Kinda Club",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-24/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-24/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-24/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-24/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-24/slide-05.jpg"
       ],
       "metrics": null
     }

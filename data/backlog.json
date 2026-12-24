@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:32:15.895Z",
+  "updated_at": "2026-12-24T23:17:37.882Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -20656,10 +20656,10 @@
       },
       "angulo": "Guía práctica que detalla tres métodos clave para la monetización musical, incluyendo el streaming y plataformas digitales.",
       "por_que": "Similar a la idea 12, se enfoca en estrategias prácticas y aplicables para la generación de ingresos musicales.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-10-18T21:03:32.928Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-24T23:17:37.882Z",
+      "post_id": "18133627282874153",
       "audience_type": "artista"
     },
     {
@@ -22735,6 +22735,32 @@
       "discovered_at": "2026-12-16T08:50:29.013Z",
       "published_at": null,
       "post_id": null
+    },
+    {
+      "id": "r15vdw",
+      "title": "No puedo vivir sin ti   Octavio Jota  Ft  sello de la cumbia primicia ((2026))",
+      "description": "",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=2n0P1Zrr6Sk",
+      "artist_name": null,
+      "artist_photo_url": null,
+      "artist_photo_credit": null,
+      "topic_tag": "networking",
+      "is_promotional": false,
+      "score_total": 3,
+      "scores": {
+        "relevancia": 3,
+        "engagement": 4,
+        "diferenciador": 3,
+        "aplicabilidad": 3
+      },
+      "angulo": "Anuncio de un lanzamiento musical futuro con un artista y sello específico.",
+      "por_que": "El contenido es demasiado específico de un lanzamiento futuro y un artista particular, sin ofrecer un valor generalizable o aplicable a la mayoría de los artistas independientes en Latinoamérica, especialmente en Chile.",
+      "status": "pending",
+      "discovered_at": "2026-12-24T23:16:32.495Z",
+      "published_at": null,
+      "post_id": null,
+      "audience_type": "artista"
     }
   ]
 }
