@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:17:37.882Z",
+  "updated_at": "2026-12-25T23:14:01.414Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -2862,10 +2862,10 @@
       },
       "angulo": "Estrategia para alcanzar millones de streams de forma independiente.",
       "por_que": "Aborda directamente el sueño de muchos artistas independientes: el éxito en plataformas de streaming sin depender de estructuras tradicionales. El 'Paso cero' es intrigante.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-08-22T22:16:13.011Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-25T23:14:01.414Z",
+      "post_id": "18134745208873392",
       "audience_type": "artista",
       "is_promotional": false,
       "supervisor_strikes": 1,
@@ -22761,6 +22761,26 @@
       "published_at": null,
       "post_id": null,
       "audience_type": "artista"
+    },
+    {
+      "id": "8q2lil",
+      "title": "The Psychology of Starpower",
+      "description": "Welcome back to Nicky at nightttt Felt like doing another episode on what makes a breakout artist. People love to throw around the ...",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=nBgvsR_9UWM",
+      "artist_name": null,
+      "artist_photo_url": null,
+      "artist_photo_credit": null,
+      "topic_tag": "general",
+      "is_promotional": false,
+      "score_total": null,
+      "scores": null,
+      "angulo": null,
+      "por_que": null,
+      "status": "pending",
+      "discovered_at": "2026-12-25T23:12:55.831Z",
+      "published_at": null,
+      "post_id": null
     }
   ]
 }

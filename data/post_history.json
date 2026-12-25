@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:17:43.904Z",
+  "updated_at": "2026-12-25T23:14:07.669Z",
   "posts": [
     {
       "platform": "instagram",
@@ -6291,6 +6291,144 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-24/slide-03.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-24/slide-04.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-24/slide-05.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-25T23:14:01.424Z",
+      "week": "2026-12-25",
+      "tema": "Llegué a millones de streams sin sello ni manager. En esta.",
+      "topic_tag": "networking",
+      "audience_type": "artista",
+      "formato": "ANTES Y DESPUÉS",
+      "cta_mode": "blando",
+      "origen_idea": "google",
+      "backlog_id": "c8wudu",
+      "winner_score": 9,
+      "post_id": "18134745208873392",
+      "caption": "Llegar a millones de streams es posible sin estructura tradicional. Aquí te mostramos el camino real. 👇\n\n#MusicaIndependiente #EstrategiaMusical #ProduccionMusical #KindaClub",
+      "hashtags": [
+        "#MusicaIndependiente",
+        "#EstrategiaMusical",
+        "#ProduccionMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Millones de streams sin sello: el mapa real",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Música que impacta",
+          "body": "Antes de pensar en plataformas, enfócate en la calidad. Trabajar tus habilidades es la base para que tu música resuene y capture la atención del oyente."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Pitch editorial a tiempo",
+          "body": "Envía tu canción a las playlists editoriales de Spotify con al menos 7 días de antelación. El pitch se revisa una vez por semana, y el timing es crucial para entrar."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Señales de descubrimiento",
+          "body": "El tráfico externo que llega a Spotify desde plataformas como TikTok o Instagram cuenta como señal de descubrimiento activo. Esto ayuda al algoritmo a recomendar tu música."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Equipo profesional",
+          "body": "Una mezcla profesional en LATAM puede costar entre USD 80 y 250 por canción. Busca ingenieros con portafolios que demuestren experiencia en tu género."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Guarda este post para tu próximo lanzamiento",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-25/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-25/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-25/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-25/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-25/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-25/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-25T23:14:07.669Z",
+      "week": "2026-12-25",
+      "tema": "Llegué a millones de streams sin sello ni manager. En esta.",
+      "topic_tag": "networking",
+      "audience_type": "artista",
+      "formato": "ANTES Y DESPUÉS",
+      "cta_mode": "blando",
+      "origen_idea": "google",
+      "backlog_id": "c8wudu",
+      "winner_score": 9,
+      "post_id": "p_inbox_url~v2.7723383628834605077",
+      "caption": "Llegar a millones de streams es posible sin estructura tradicional. Aquí te mostramos el camino real. 👇\n\n#MusicaIndependiente #EstrategiaMusical #ProduccionMusical #KindaClub",
+      "hashtags": [
+        "#MusicaIndependiente",
+        "#EstrategiaMusical",
+        "#ProduccionMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Millones de streams sin sello: el mapa real",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Música que impacta",
+          "body": "Antes de pensar en plataformas, enfócate en la calidad. Trabajar tus habilidades es la base para que tu música resuene y capture la atención del oyente."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Pitch editorial a tiempo",
+          "body": "Envía tu canción a las playlists editoriales de Spotify con al menos 7 días de antelación. El pitch se revisa una vez por semana, y el timing es crucial para entrar."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Señales de descubrimiento",
+          "body": "El tráfico externo que llega a Spotify desde plataformas como TikTok o Instagram cuenta como señal de descubrimiento activo. Esto ayuda al algoritmo a recomendar tu música."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Equipo profesional",
+          "body": "Una mezcla profesional en LATAM puede costar entre USD 80 y 250 por canción. Busca ingenieros con portafolios que demuestren experiencia en tu género."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Guarda este post para tu próximo lanzamiento",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-25/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-25/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-25/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-25/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-25/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-25/slide-06.jpg"
       ],
       "metrics": null
     }
