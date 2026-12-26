@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:14:01.414Z",
+  "updated_at": "2026-12-26T22:27:09.443Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -3140,12 +3140,14 @@
       },
       "angulo": "Estrategias y acciones prácticas para el uso efectivo de redes sociales.",
       "por_que": "Las redes sociales son la principal herramienta de marketing para artistas independientes. Ofrecer consejos aplicables y una guía de identidad es fundamental.",
-      "status": "pending",
+      "status": "skipped",
       "discovered_at": "2026-08-23T22:16:23.986Z",
       "published_at": null,
       "post_id": null,
       "audience_type": "artista",
-      "is_promotional": false
+      "is_promotional": false,
+      "skipped_at": "2026-12-26T22:27:09.443Z",
+      "skipped_reason": "Carrusel menciona agencia/consultora de terceros: submithub — nunca se permite, sin importar el contexto."
     },
     {
       "id": "bfimph",
@@ -22773,12 +22775,38 @@
       "artist_photo_credit": null,
       "topic_tag": "general",
       "is_promotional": false,
+      "score_total": 6.5,
+      "scores": {
+        "relevancia": 7,
+        "engagement": 6,
+        "diferenciador": 6,
+        "aplicabilidad": 7
+      },
+      "angulo": "Análisis psicológico de los factores que contribuyen al éxito y al 'breakout' de un artista.",
+      "por_que": "Aunque más aspiracional, entender los elementos que crean 'starpower' puede inspirar y guiar a los artistas emergentes en su desarrollo de marca personal y estrategia a largo plazo.",
+      "status": "pending",
+      "discovered_at": "2026-12-25T23:12:55.831Z",
+      "published_at": null,
+      "post_id": null,
+      "audience_type": "artista"
+    },
+    {
+      "id": "2yunb6",
+      "title": "How Indie Artists REALLY Get Discovered on Spotify 🎧",
+      "description": "Want more organic streams? This is how indie artists are actually getting discovered today—through SEO playlists! Stop waiting to ...",
+      "source": "youtube",
+      "source_url": "https://youtube.com/watch?v=jC7d_zDe8Zk",
+      "artist_name": null,
+      "artist_photo_url": null,
+      "artist_photo_credit": null,
+      "topic_tag": "distribucion",
+      "is_promotional": false,
       "score_total": null,
       "scores": null,
       "angulo": null,
       "por_que": null,
       "status": "pending",
-      "discovered_at": "2026-12-25T23:12:55.831Z",
+      "discovered_at": "2026-12-26T22:27:06.085Z",
       "published_at": null,
       "post_id": null
     }
