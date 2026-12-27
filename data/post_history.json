@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:14:07.669Z",
+  "updated_at": "2026-12-27T22:41:38.766Z",
   "posts": [
     {
       "platform": "instagram",
@@ -6429,6 +6429,144 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-25/slide-04.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-25/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-25/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-27T22:41:31.778Z",
+      "week": "2026-12-27",
+      "tema": "#ArtistasEmergentes #LanzamientoMusical #Spotify",
+      "topic_tag": "distribucion",
+      "audience_type": "artista",
+      "formato": "PASO A PASO",
+      "cta_mode": "directo",
+      "origen_idea": "youtube_viral",
+      "backlog_id": "fd3jgj",
+      "winner_score": 9.25,
+      "post_id": "18105608999385726",
+      "caption": "Lanzar música sin un plan claro es un desperdicio de potencial. Aquí te decimos qué hacer 👇\n\n#LanzamientoMusical #MusicaIndependiente #SpotifyForArtists #KindaClub",
+      "hashtags": [
+        "#LanzamientoMusical",
+        "#MusicaIndependiente",
+        "#SpotifyForArtists",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Deja de lanzar singles sin estrategia: haz ESTO",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Sin plan, es ruido",
+          "body": "Lanzar canciones sueltas sin objetivos claros o promoción planificada es como tirar sonidos al vacío. La mayoría se pierde sin alcanzar oyentes."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "El pitch editorial: tu primera ventana",
+          "body": "Spotify for Artists permite enviar tu pitch 7 días antes. Es tu oportunidad de que curadores escuchen y consideren tu tema para playlists editoriales."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Construye señales de descubrimiento",
+          "body": "El algoritmo necesita datos. Promociona activamente tu lanzamiento en redes, dirigiendo tráfico externo a tu perfil de Spotify. Esto le indica interés real."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Entiende el ciclo de feedback",
+          "body": "Analiza qué funcionó y qué no. Usa los datos de Spotify for Artists para refinar tu próxima estrategia, no lances a ciegas de nuevo."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Busca equipo y postula tu música en Kinda Club",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-27/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-27/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-27/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-27/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-27/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-27/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-27T22:41:38.766Z",
+      "week": "2026-12-27",
+      "tema": "#ArtistasEmergentes #LanzamientoMusical #Spotify",
+      "topic_tag": "distribucion",
+      "audience_type": "artista",
+      "formato": "PASO A PASO",
+      "cta_mode": "directo",
+      "origen_idea": "youtube_viral",
+      "backlog_id": "fd3jgj",
+      "winner_score": 9.25,
+      "post_id": "p_inbox_url~v2.7724117320196524040",
+      "caption": "Lanzar música sin un plan claro es un desperdicio de potencial. Aquí te decimos qué hacer 👇\n\n#LanzamientoMusical #MusicaIndependiente #SpotifyForArtists #KindaClub",
+      "hashtags": [
+        "#LanzamientoMusical",
+        "#MusicaIndependiente",
+        "#SpotifyForArtists",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Deja de lanzar singles sin estrategia: haz ESTO",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Sin plan, es ruido",
+          "body": "Lanzar canciones sueltas sin objetivos claros o promoción planificada es como tirar sonidos al vacío. La mayoría se pierde sin alcanzar oyentes."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "El pitch editorial: tu primera ventana",
+          "body": "Spotify for Artists permite enviar tu pitch 7 días antes. Es tu oportunidad de que curadores escuchen y consideren tu tema para playlists editoriales."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Construye señales de descubrimiento",
+          "body": "El algoritmo necesita datos. Promociona activamente tu lanzamiento en redes, dirigiendo tráfico externo a tu perfil de Spotify. Esto le indica interés real."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Entiende el ciclo de feedback",
+          "body": "Analiza qué funcionó y qué no. Usa los datos de Spotify for Artists para refinar tu próxima estrategia, no lances a ciegas de nuevo."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Busca equipo y postula tu música en Kinda Club",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-27/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-27/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-27/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-27/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-27/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-27/slide-06.jpg"
       ],
       "metrics": null
     }
