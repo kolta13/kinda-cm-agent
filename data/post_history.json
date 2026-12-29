@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:41:38.766Z",
+  "updated_at": "2026-12-29T02:06:45.041Z",
   "posts": [
     {
       "platform": "instagram",
@@ -6567,6 +6567,158 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-27/slide-04.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-27/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-27/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-29T02:06:38.641Z",
+      "week": "2026-12-29",
+      "tema": "34 ejemplos de los mejores sitios web para la planificación de eventos",
+      "topic_tag": "shows",
+      "audience_type": "profesional",
+      "formato": "ERROR Y CONSECUENCIA",
+      "cta_mode": "blando",
+      "origen_idea": "google",
+      "backlog_id": "gqr0np",
+      "winner_score": 8,
+      "post_id": "18001660485024196",
+      "caption": "Planificar eventos digitales puede ser complejo. Estos son 5 errores que debes evitar. 👇\n\n#MusicaLatina #ProduccionMusical #MarketingMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#ProduccionMusical",
+        "#MarketingMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Errores comunes en la planificación de eventos online",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 1",
+          "titulo": "Ignorar la plataforma de streaming",
+          "body": "No definir la plataforma principal (ej. Twitch, YouTube Live) genera confusión. Elige una y optimiza la experiencia ahí primero."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 2",
+          "titulo": "Falta de interacción en vivo",
+          "body": "Un evento virtual sin chat en vivo o Q&A pierde el valor de la conexión. Prepara momentos para que la audiencia participe activamente."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 3",
+          "titulo": "Promocionar sin segmentar",
+          "body": "Usar Meta Ads sin definir audiencias específicas diluye el presupuesto. Segmenta por intereses musicales o demografía para llegar a oyentes reales."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 4",
+          "titulo": "Ignorar la calidad de audio",
+          "body": "El audio deficiente en un evento musical es fatal. Invierte en un buen micrófono y configuración, el máster final depende de ello."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 5",
+          "titulo": "No planificar la continuidad",
+          "body": "Eventos cortos y sin transiciones fluidas se sienten fragmentados. Define horarios claros y considera un hilo conductor para mantener la atención."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "La planificación digital requiere estrategia. Guarda este post",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-29/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-29/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-29/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-29/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-29/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-29/slide-06.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-29/slide-07.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-29T02:06:45.041Z",
+      "week": "2026-12-29",
+      "tema": "34 ejemplos de los mejores sitios web para la planificación de eventos",
+      "topic_tag": "shows",
+      "audience_type": "profesional",
+      "formato": "ERROR Y CONSECUENCIA",
+      "cta_mode": "blando",
+      "origen_idea": "google",
+      "backlog_id": "gqr0np",
+      "winner_score": 8,
+      "post_id": "p_inbox_url~v2.7724541231988279317",
+      "caption": "Planificar eventos digitales puede ser complejo. Estos son 5 errores que debes evitar. 👇\n\n#MusicaLatina #ProduccionMusical #MarketingMusical #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#ProduccionMusical",
+        "#MarketingMusical",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Errores comunes en la planificación de eventos online",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 1",
+          "titulo": "Ignorar la plataforma de streaming",
+          "body": "No definir la plataforma principal (ej. Twitch, YouTube Live) genera confusión. Elige una y optimiza la experiencia ahí primero."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 2",
+          "titulo": "Falta de interacción en vivo",
+          "body": "Un evento virtual sin chat en vivo o Q&A pierde el valor de la conexión. Prepara momentos para que la audiencia participe activamente."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 3",
+          "titulo": "Promocionar sin segmentar",
+          "body": "Usar Meta Ads sin definir audiencias específicas diluye el presupuesto. Segmenta por intereses musicales o demografía para llegar a oyentes reales."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 4",
+          "titulo": "Ignorar la calidad de audio",
+          "body": "El audio deficiente en un evento musical es fatal. Invierte en un buen micrófono y configuración, el máster final depende de ello."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "ERROR 5",
+          "titulo": "No planificar la continuidad",
+          "body": "Eventos cortos y sin transiciones fluidas se sienten fragmentados. Define horarios claros y considera un hilo conductor para mantener la atención."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "La planificación digital requiere estrategia. Guarda este post",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-29/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-29/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-29/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-29/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-29/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-29/slide-06.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-29/slide-07.jpg"
       ],
       "metrics": null
     }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:41:31.769Z",
+  "updated_at": "2026-12-29T02:06:38.636Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -4677,10 +4677,10 @@
       },
       "angulo": "Recopilación curada de herramientas digitales esenciales para la gestión y éxito de eventos.",
       "por_que": "Los profesionales buscan constantemente herramientas que les faciliten el trabajo y mejoren la calidad de sus servicios. Esta lista es un recurso valioso.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-08-29T03:27:41.015Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-29T02:06:38.636Z",
+      "post_id": "18001660485024196",
       "audience_type": "profesional"
     },
     {
@@ -16910,13 +16910,15 @@
       },
       "angulo": "Advertencia y guía para artistas sobre la cautela necesaria al registrar canciones que incorporan IA, enfatizando la importancia de una base humana.",
       "por_que": "Aborda un aspecto legal y práctico crucial para los creadores que utilizan IA, ofreciendo orientación sobre cómo navegar los derechos de autor y la propiedad intelectual.",
-      "status": "pending",
+      "status": "skipped",
       "discovered_at": "2026-10-11T22:27:07.494Z",
       "published_at": null,
       "post_id": null,
       "audience_type": "profesional",
-      "supervisor_strikes": 1,
-      "last_supervisor_rejection": "[Regla 7] La portada no anuncia explícitamente que el post trata de errores o mitos, pero el slide 2 'La IA creó el 100% de la obra' y el slide 3 'Usar IA es un atajo al registro' suenan a malas prácticas o afirmaciones falsas que el lector necesita desmentir. | [Regla 7] El título 'Mezclar IA con tu voz es suficiente' suena a una afirmación falsa o mala práctica que el lector necesita desmentir, ya que la portada no anunció que el post trata de mitos."
+      "supervisor_strikes": 2,
+      "last_supervisor_rejection": "[Regla 7] El título del slide 2, 'Omitir la base humana', suena a una mala práctica o error que el lector necesita descubrir, pero la portada no anunció explícitamente que el post trata de errores o mitos.",
+      "skipped_at": "2026-12-29T02:05:27.972Z",
+      "skipped_reason": "Supervisor rechazó en 2 días distintos: [Regla 7] El título del slide 2, 'Omitir la base humana', suena a una mala práctica o error que el lector necesita descubrir, pero la portada no anunció explícitamente que el post trata de errores o mitos."
     },
     {
       "id": "vvv7hv",
