@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:57:19.072Z",
+  "updated_at": "2026-12-31T00:06:09.187Z",
   "posts": [
     {
       "platform": "instagram",
@@ -6843,6 +6843,144 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-29/slide-03.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-29/slide-04.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-29/slide-05.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-31T00:05:52.201Z",
+      "week": "2026-12-31",
+      "tema": "Verdades de la industria musical que nadie te dice: ¿qué.",
+      "topic_tag": "networking",
+      "audience_type": "artista",
+      "formato": "ANTES Y DESPUÉS",
+      "cta_mode": "blando",
+      "origen_idea": "google",
+      "backlog_id": "4nwfjh",
+      "winner_score": 9,
+      "post_id": "17999645480847754",
+      "caption": "Muchos esperan a que el sello o manager perfecto toque a su puerta. La realidad es que tu carrera se construye paso a paso, con tus propias acciones. 👇\n\n#MusicaLatina #MarketingMusical #ArtistaIndependiente #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#MarketingMusical",
+        "#ArtistaIndependiente",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Construye tu carrera: no esperes a que otros te llamen",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Esperar al manager ideal",
+          "body": "La mayoría espera un manager o sello perfecto. Una carrera se construye con acciones, no con la esperanza de un tercero que te 'descubra'."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Tomar control desde el día uno",
+          "body": "Tu proyecto necesita impulso activo: contactar profesionales para mezclar (USD 80-250/canción en LATAM) y planificar tus lanzamientos tú mismo."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "El 'pitch' a playlists",
+          "body": "Spotify pide el pitch 7 días antes del lanzamiento. No contar con esto significa perder la oportunidad de entrar a playlists editoriales."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Dependencia de terceros",
+          "body": "Un contrato de licencia a perpetuidad te cede el máster para siempre. Entiende las cláusulas antes de firmar cualquier acuerdo."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Toma el control de tu carrera musical hoy",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-31T00:06:09.187Z",
+      "week": "2026-12-31",
+      "tema": "Verdades de la industria musical que nadie te dice: ¿qué.",
+      "topic_tag": "networking",
+      "audience_type": "artista",
+      "formato": "ANTES Y DESPUÉS",
+      "cta_mode": "blando",
+      "origen_idea": "google",
+      "backlog_id": "4nwfjh",
+      "winner_score": 9,
+      "post_id": "p_inbox_url~v2.7725252555437230098",
+      "caption": "Muchos esperan a que el sello o manager perfecto toque a su puerta. La realidad es que tu carrera se construye paso a paso, con tus propias acciones. 👇\n\n#MusicaLatina #MarketingMusical #ArtistaIndependiente #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#MarketingMusical",
+        "#ArtistaIndependiente",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Construye tu carrera: no esperes a que otros te llamen",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Esperar al manager ideal",
+          "body": "La mayoría espera un manager o sello perfecto. Una carrera se construye con acciones, no con la esperanza de un tercero que te 'descubra'."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Tomar control desde el día uno",
+          "body": "Tu proyecto necesita impulso activo: contactar profesionales para mezclar (USD 80-250/canción en LATAM) y planificar tus lanzamientos tú mismo."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "El 'pitch' a playlists",
+          "body": "Spotify pide el pitch 7 días antes del lanzamiento. No contar con esto significa perder la oportunidad de entrar a playlists editoriales."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Dependencia de terceros",
+          "body": "Un contrato de licencia a perpetuidad te cede el máster para siempre. Entiende las cláusulas antes de firmar cualquier acuerdo."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Toma el control de tu carrera musical hoy",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-06.jpg"
       ],
       "metrics": null
     }

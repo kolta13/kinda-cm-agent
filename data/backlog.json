@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:57:12.622Z",
+  "updated_at": "2026-12-31T00:05:52.191Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -2887,10 +2887,10 @@
       },
       "angulo": "Revela verdades ocultas sobre la construcción de una carrera musical.",
       "por_que": "Desmitifica la dependencia de terceros (sellos, managers) y empodera al artista a tomar el control de su carrera desde el principio, ofreciendo una perspectiva más realista.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-08-22T22:16:13.011Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-31T00:05:52.191Z",
+      "post_id": "17999645480847754",
       "audience_type": "artista",
       "is_promotional": false
     },
