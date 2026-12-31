@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T00:05:52.191Z",
+  "updated_at": "2026-12-31T23:56:00.106Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -4863,10 +4863,10 @@
       },
       "angulo": "Identificación de formatos de contenido clave para el éxito masivo y la construcción de carreras musicales independientes.",
       "por_que": "Ofrece una guía clara y basada en resultados sobre qué tipo de contenido funciona mejor para el crecimiento de artistas en la era digital.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-08-29T03:27:41.015Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2026-12-31T23:56:00.106Z",
+      "post_id": "18344659618302542",
       "audience_type": "artista"
     },
     {

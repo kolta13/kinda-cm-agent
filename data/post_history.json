@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T00:06:09.187Z",
+  "updated_at": "2026-12-31T23:56:06.604Z",
   "posts": [
     {
       "platform": "instagram",
@@ -6981,6 +6981,158 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-04.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2026-12-31T23:56:00.115Z",
+      "week": "2026-12-31",
+      "tema": "Los formatos de contenido que hacen crecer a un artista",
+      "topic_tag": "marketing",
+      "audience_type": "artista",
+      "formato": "ANTES Y DESPUÉS",
+      "cta_mode": "blando",
+      "origen_idea": "youtube_viral",
+      "backlog_id": "emueyk",
+      "winner_score": 9,
+      "post_id": "18344659618302542",
+      "caption": "Los formatos de contenido correctos marcan la diferencia entre una canción y una carrera. 👇\n\n#MusicaIndependiente #MarketingMusical #KindaClub",
+      "hashtags": [
+        "#MusicaIndependiente",
+        "#MarketingMusical",
+        "#FormatosDeContenido",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Formatos de contenido que construyen carreras musicales",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Performance multiángulo",
+          "body": "La mayoría se enfoca en un solo corte. Artistas exitosos muestran la misma canción desde diferentes perspectivas: concierto, ensayo, detrás de cámaras, o versiones alternativas."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Visualizers con transición",
+          "body": "Un visualizer estático es fácil de ignorar. Los que funcionan integran cortes rápidos, cambios de ritmo o elementos gráficos que siguen la dinámica de la canción."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Storytelling POV (Punto de Vista)",
+          "body": "En lugar de solo mostrar la canción, se narra una historia. El formato POV conecta emocionalmente, haciendo que la audiencia se sienta parte de la experiencia."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Contenido de 'detrás de cámaras'",
+          "body": "Mostrar el proceso creativo (grabación, composición, mezcla) humaniza al artista. La audiencia valora la autenticidad y el esfuerzo real detrás de cada lanzamiento."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "5",
+          "titulo": "Versiones acústicas o 'stripped'",
+          "body": "Desnudar una canción permite apreciar la melodía y la letra. Estas versiones dan una nueva vida al tema y atraen a oyentes que buscan algo más íntimo."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Adapta estos formatos a tu sonido y plataforma",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-06.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-07.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2026-12-31T23:56:06.604Z",
+      "week": "2026-12-31",
+      "tema": "Los formatos de contenido que hacen crecer a un artista",
+      "topic_tag": "marketing",
+      "audience_type": "artista",
+      "formato": "ANTES Y DESPUÉS",
+      "cta_mode": "blando",
+      "origen_idea": "youtube_viral",
+      "backlog_id": "emueyk",
+      "winner_score": 9,
+      "post_id": "p_inbox_url~v2.7725620524096981000",
+      "caption": "Los formatos de contenido correctos marcan la diferencia entre una canción y una carrera. 👇\n\n#MusicaIndependiente #MarketingMusical #KindaClub",
+      "hashtags": [
+        "#MusicaIndependiente",
+        "#MarketingMusical",
+        "#FormatosDeContenido",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Formatos de contenido que construyen carreras musicales",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Performance multiángulo",
+          "body": "La mayoría se enfoca en un solo corte. Artistas exitosos muestran la misma canción desde diferentes perspectivas: concierto, ensayo, detrás de cámaras, o versiones alternativas."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Visualizers con transición",
+          "body": "Un visualizer estático es fácil de ignorar. Los que funcionan integran cortes rápidos, cambios de ritmo o elementos gráficos que siguen la dinámica de la canción."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Storytelling POV (Punto de Vista)",
+          "body": "En lugar de solo mostrar la canción, se narra una historia. El formato POV conecta emocionalmente, haciendo que la audiencia se sienta parte de la experiencia."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Contenido de 'detrás de cámaras'",
+          "body": "Mostrar el proceso creativo (grabación, composición, mezcla) humaniza al artista. La audiencia valora la autenticidad y el esfuerzo real detrás de cada lanzamiento."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "5",
+          "titulo": "Versiones acústicas o 'stripped'",
+          "body": "Desnudar una canción permite apreciar la melodía y la letra. Estas versiones dan una nueva vida al tema y atraen a oyentes que buscan algo más íntimo."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Adapta estos formatos a tu sonido y plataforma",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-06.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-07.jpg"
       ],
       "metrics": null
     }
