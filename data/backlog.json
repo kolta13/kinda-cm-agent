@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:56:00.106Z",
+  "updated_at": "2027-01-02T00:14:31.495Z",
   "ideas": [
     {
       "id": "2r02zo",
@@ -39,10 +39,10 @@
       },
       "angulo": "Guía paso a paso y consejos prácticos para optimizar perfiles y estrategias de lanzamiento para ser considerado en playlists editoriales de Spotify.",
       "por_que": "Ofrece una guía clara y accionable para un objetivo principal de los artistas: ser descubierto en Spotify. La mención de 2026 añade un toque de actualidad.",
-      "status": "pending",
+      "status": "published",
       "discovered_at": "2026-08-16T05:20:07.026Z",
-      "published_at": null,
-      "post_id": null,
+      "published_at": "2027-01-02T00:14:31.495Z",
+      "post_id": "18133630138912347",
       "is_promotional": false
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:56:06.604Z",
+  "updated_at": "2027-01-02T00:14:38.316Z",
   "posts": [
     {
       "platform": "instagram",
@@ -7133,6 +7133,144 @@
         "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-05.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-06.jpg",
         "https://kindagrowth.cl/asistente/output/semana-2026-12-31/slide-07.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "instagram",
+      "status": "published",
+      "published_at": "2027-01-02T00:14:31.502Z",
+      "week": "2027-01-02",
+      "tema": "How To Get On Spotify Editorial Playlists In 2026",
+      "topic_tag": "distribucion",
+      "audience_type": "artista",
+      "formato": "PASO A PASO",
+      "cta_mode": "directo",
+      "origen_idea": "google",
+      "backlog_id": "r43nc4",
+      "winner_score": 9,
+      "post_id": "18133630138912347",
+      "caption": "Las playlists editoriales de Spotify son clave para el descubrimiento. Aquí te explicamos cómo optimizar tus lanzamientos para ser considerado. 👇\n\n#MusicaLatina #SpotifyParaArtistas #PlaylistsSpotify #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#SpotifyParaArtistas",
+        "#PlaylistsSpotify",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Cómo ser seleccionado para playlists editoriales de Spotify en 2026",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Completa tu perfil de artista",
+          "body": "Asegúrate de que tu bio, fotos y metadatos estén al día. Los editores revisan tu perfil para entender tu proyecto y profesionalismo."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Envía tu música con antelación",
+          "body": "Usa la pestaña de 'pitch' en Spotify for Artists al menos 7 días antes del lanzamiento. Esto da tiempo a los editores para considerar tu tema."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Define tu propuesta de valor",
+          "body": "No es solo el género. Comunica qué te hace único: tu sonido, tus influencias, la historia detrás de la canción o el álbum."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Genera contexto de lanzamiento",
+          "body": "Prepara una estrategia de marketing. Señales de interés externo y comunidad activa pueden influir en la decisión editorial."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Busca equipo y postula tu música en Kinda Club",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2027-01-02/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2027-01-02/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2027-01-02/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2027-01-02/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2027-01-02/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2027-01-02/slide-06.jpg"
+      ],
+      "metrics": null
+    },
+    {
+      "platform": "tiktok",
+      "status": "draft_sent",
+      "published_at": "2027-01-02T00:14:38.316Z",
+      "week": "2027-01-02",
+      "tema": "How To Get On Spotify Editorial Playlists In 2026",
+      "topic_tag": "distribucion",
+      "audience_type": "artista",
+      "formato": "PASO A PASO",
+      "cta_mode": "directo",
+      "origen_idea": "google",
+      "backlog_id": "r43nc4",
+      "winner_score": 9,
+      "post_id": "p_inbox_url~v2.7725996571107805192",
+      "caption": "Las playlists editoriales de Spotify son clave para el descubrimiento. Aquí te explicamos cómo optimizar tus lanzamientos para ser considerado. 👇\n\n#MusicaLatina #SpotifyParaArtistas #PlaylistsSpotify #KindaClub",
+      "hashtags": [
+        "#MusicaLatina",
+        "#SpotifyParaArtistas",
+        "#PlaylistsSpotify",
+        "#KindaClub"
+      ],
+      "slides": [
+        {
+          "tipo": "portada",
+          "etiqueta": null,
+          "titulo": "Cómo ser seleccionado para playlists editoriales de Spotify en 2026",
+          "body": null
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "1",
+          "titulo": "Completa tu perfil de artista",
+          "body": "Asegúrate de que tu bio, fotos y metadatos estén al día. Los editores revisan tu perfil para entender tu proyecto y profesionalismo."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "2",
+          "titulo": "Envía tu música con antelación",
+          "body": "Usa la pestaña de 'pitch' en Spotify for Artists al menos 7 días antes del lanzamiento. Esto da tiempo a los editores para considerar tu tema."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "3",
+          "titulo": "Define tu propuesta de valor",
+          "body": "No es solo el género. Comunica qué te hace único: tu sonido, tus influencias, la historia detrás de la canción o el álbum."
+        },
+        {
+          "tipo": "contenido",
+          "etiqueta": "4",
+          "titulo": "Genera contexto de lanzamiento",
+          "body": "Prepara una estrategia de marketing. Señales de interés externo y comunidad activa pueden influir en la decisión editorial."
+        },
+        {
+          "tipo": "cta",
+          "etiqueta": null,
+          "titulo": "Busca equipo y postula tu música en Kinda Club",
+          "body": null
+        }
+      ],
+      "image_urls": [
+        "https://kindagrowth.cl/asistente/output/semana-2027-01-02/slide-01.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2027-01-02/slide-02.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2027-01-02/slide-03.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2027-01-02/slide-04.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2027-01-02/slide-05.jpg",
+        "https://kindagrowth.cl/asistente/output/semana-2027-01-02/slide-06.jpg"
       ],
       "metrics": null
     }
